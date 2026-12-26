@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "notes": "Manually added or overridden devices. scripts/sync_catalog.py always merges these with highest priority so weekly upstream syncs never remove them or widen explicit region lists.",
+  "devices": []
+}

@@ -4,13 +4,32 @@ Public, metadata-only catalog and permanent official OTA link database for **OPP
 
 > **Zero firmware binaries are hosted here.** Only device metadata and permanent official Oplus `downloadCheck` / `gauss-componentotamanual` URLs.
 
+## Browse & Search (Fast, Scales to 50,000+ Links)
+- **Live Web UI (GitHub Pages):** https://codexoflost.github.io/oplus-ota-database/
+  - Instant search by model, device name, version, OTA build, patch, or region
+  - Filter by brand/region/source, paginated for mobile speed, 1-click **Copy URL** and **Copy `gh workflow run`** CLI
+  - **Tracked Devices** tab lists all catalog devices, possible country versions, and `manual` overrides
+- **Compact Model Summary CSV (GitHub-searchable):** [`index/models.csv`](index/models.csv) — 1 row per device
+- **Canonical Per-Device JSON:** `history/<brand>/<model>.json`
+
 ## Live Stats
 <!-- STATS:START -->
-- **Updated (UTC):** `2026-12-26T14:45:56Z`
+- **Updated (UTC):** `2026-12-26T16:09:41Z`
 - **Tracked Phone Models (~2021–2026):** `641` ({'oneplus': 118, 'oppo': 273, 'realme': 250})
 - **Models with Archived Links:** `93`
 - **Total Archived OTA Links:** `1212` ({'oneplus': 663, 'oppo': 449, 'realme': 100})
 <!-- STATS:END -->
+
+## Manually Add a Device (with Country Versions)
+1. **Via GitHub Actions (recommended):** open [Add Device (Manual)](https://github.com/CodexofLost/oplus-ota-database/actions/workflows/add-device.yml) → **Run workflow**, enter `brand`, `model`, `market_name`, `scope` (`global`/`cn`/`both`), `regions` (`auto`, `all-global`, `priority`, or e.g. `IN,EU,ID,SG`), optional `product_names` (`IN:RMX5090IN,EU:RMX5090EEA`), and toggle `probe_now` to immediately scan those country versions.
+2. **Via CLI:**
+   ```bash
+   python3 scripts/add_device.py --list-regions
+   python3 scripts/add_device.py --brand realme --model RMX5090 \
+     --market-name "realme GT 7 Pro Racing" --scope global \
+     --regions IN,EU,ID,SG --product-names IN:RMX5090IN,EU:RMX5090EEA
+   ```
+Entries persist in `catalog/manual_devices.json` and always override weekly upstream syncs (explicit `regions` are never widened).
 
 ## Upstream Device Sources (fetched directly, no forks)
 - [`RemuruSama/OTA-Pulse`](https://github.com/RemuruSama/OTA-Pulse) — exact `productName`, regions, and `firmwareGroups` (realme & OnePlus)
@@ -19,9 +38,11 @@ Public, metadata-only catalog and permanent official OTA link database for **OPP
 - [`roms.danielspringer.at`](https://roms.danielspringer.at/) — initial historical backfill for supported models
 
 ## Repository Layout
-- `catalog/devices.json` — deduplicated ~2021–2026 phone catalog
+- `catalog/devices.json` — consolidated device catalog
+- `catalog/manual_devices.json` — persistent manual devices & country overrides (highest merge priority)
 - `history/<brand>/<model>.json` — append-only permanent OTA links per device
-- `history_index.csv` — flat searchable index across all devices & regions
+- `index/models.csv` — 1-row-per-device GitHub-searchable summary CSV
+- `docs/index.html` + `docs/data/{all,devices}.json` — GitHub Pages static search UI and compact gzip payloads
 - `state.json` — cached active pairs (`last_ota_version`, winning `mode`/`product_name`) + `checked_empty` cooldowns
 
 ## Quick Lookup
@@ -31,7 +52,8 @@ python3 scripts/watch_otas.py --mode lookup --models RMX3844 --version 16.0.5
 ```
 
 ## Workflows
-- `sync-catalog.yml` (weekly Sunday) — pulls newly launched devices from upstream repos
+- `add-device.yml` (manual dispatch) — add/update a device with exact country versions and optional immediate probe
+- `sync-catalog.yml` (weekly Sunday) — pulls newly launched devices while preserving `catalog/manual_devices.json`
 - `discover-sharded.yml` (weekly Monday, 4 shards) — discovers active `(model, region)` feeds safely with rate-limit guards
 - `watch-otas.yml` (daily) — 1-request-per-active-pair check appending every new build forever
-- `validate.yml` — compile, unit tests, and YAML lint
+- `validate.yml` — compile, unit tests, and YAML lint (scoped via `paths:`)

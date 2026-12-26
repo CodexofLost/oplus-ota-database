@@ -1,0 +1,122 @@
+name: Add Device (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: Device brand
+        required: true
+        type: choice
+        options:
+          - realme
+          - oppo
+          - oneplus
+      model:
+        description: Hardware model code (e.g. RMX5090, CPH2743, PKZ110)
+        required: true
+        type: string
+      market_name:
+        description: Marketing name (e.g. realme GT 7 Pro Racing)
+        required: true
+        type: string
+      scope:
+        description: Market scope (controls 'auto' region expansion)
+        required: true
+        default: global
+        type: choice
+        options:
+          - global
+          - cn
+          - both
+      regions:
+        description: "auto | all-global | priority | comma-separated codes (e.g. IN,EU,ID,SG)"
+        required: true
+        default: auto
+        type: string
+      product_names:
+        description: "Optional overrides REGION:PRODUCT_NAME,... (e.g. IN:RMX5090IN,EU:RMX5090EEA)"
+        required: false
+        default: ""
+        type: string
+      default_letters:
+        description: "Optional OTA branch letters (default: F,C,A,H,J)"
+        required: false
+        default: ""
+        type: string
+      notes:
+        description: "Optional note (chipset, launch date, etc.)"
+        required: false
+        default: ""
+        type: string
+      probe_now:
+        description: Immediately probe all selected country versions on update/v3
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oplus-ota-db-writer
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Ensure cryptography is installed
+        run: |
+          if ! python3 -c "import cryptography" 2>/dev/null; then
+            python3 -m pip install --quiet cryptography
+          fi
+      - name: Validate & save manual device
+        env:
+          BRAND: ${{ inputs.brand }}
+          MODEL: ${{ inputs.model }}
+          MARKET_NAME: ${{ inputs.market_name }}
+          SCOPE: ${{ inputs.scope }}
+          REGIONS: ${{ inputs.regions }}
+          PRODUCT_NAMES: ${{ inputs.product_names }}
+          DEFAULT_LETTERS: ${{ inputs.default_letters }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          python3 scripts/add_device.py \
+            --root . \
+            --brand "$BRAND" \
+            --model "$MODEL" \
+            --market-name "$MARKET_NAME" \
+            --scope "$SCOPE" \
+            --regions "$REGIONS" \
+            --product-names "$PRODUCT_NAMES" \
+            --default-letters "$DEFAULT_LETTERS" \
+            --notes "$NOTES"
+      - name: Probe selected country versions now
+        if: ${{ inputs.probe_now }}
+        env:
+          MODEL: ${{ inputs.model }}
+        run: |
+          python3 scripts/watch_otas.py \
+            --root . \
+            --mode discover \
+            --models "$MODEL" \
+            --max-pairs 0
+      - name: Commit manual device & indexes
+        env:
+          MODEL: ${{ inputs.model }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain catalog/manual_devices.json catalog/devices.json history state.json index docs/data README.md)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git add catalog/manual_devices.json catalog/devices.json history state.json index docs/data README.md
+          MODEL_UPPER="$(printf '%s' "$MODEL" | tr '[:lower:]' '[:upper:]')"
+          git commit -m "feat(catalog): add/update manual device ${MODEL_UPPER}"
+          git pull --rebase origin main
+          git push origin main

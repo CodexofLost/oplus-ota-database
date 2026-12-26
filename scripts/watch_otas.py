@@ -11,6 +11,8 @@ Modes:
 - ``merge-shards`` Merges partial shard output JSON files from parallel CI jobs.
 - ``record``      Appends a single externally-discovered OTA JSON record (used by
                   oplus-ota-extractor when OTA_DB_TOKEN is configured).
+- ``reindex``     Regenerates ``index/models.csv``, ``docs/data/all.json``,
+                  ``docs/data/devices.json``, and ``README.md`` stats offline.
 - ``lookup``      Prints matching historical records from local history/ JSON files.
 
 Every mode preserves permanent ``downloadCheck`` / manual URLs only — never
@@ -129,9 +131,20 @@ def append_history_record(
 
 
 def regenerate_indexes(root: Path) -> dict[str, int]:
-    """Rebuild ``history_index.csv`` and ``README.md`` live stats block."""
+    """Rebuild compact searchable indexes and ``README.md`` live stats block.
+
+    Emits:
+    - ``index/models.csv``      1 row per device with archived links (stays tiny
+                                and always searchable in GitHub's CSV viewer).
+    - ``docs/data/all.json``    Compact array-of-arrays payload for GitHub Pages
+                                (gzip-served; scales smoothly to 50,000+ rows).
+    - ``docs/data/devices.json`` Compact array-of-arrays catalog listing all
+                                tracked devices, regions, sources, and build count.
+    """
     history_root = root / "history"
     rows: list[list[Any]] = []
+    model_rows: list[list[Any]] = []
+    build_count_by_model: dict[str, int] = {}
     models_with_history = 0
     by_brand: dict[str, int] = {}
 
@@ -143,13 +156,39 @@ def regenerate_indexes(root: Path) -> dict[str, int]:
                 continue
             models_with_history += 1
             brand = doc.get("brand", p.parent.name)
+            model = doc.get("model", p.stem)
+            market_name = doc.get("market_name", "")
             by_brand[brand] = by_brand.get(brand, 0) + len(builds)
+            build_count_by_model[model.upper()] = len(builds)
+
+            newest = max(
+                builds,
+                key=lambda b: (
+                    str(b.get("security_patch") or ""),
+                    str(b.get("ota_version") or ""),
+                    str(b.get("version_name") or ""),
+                ),
+            )
+            model_rows.append(
+                [
+                    brand,
+                    model,
+                    market_name,
+                    len(builds),
+                    newest.get("version_name", ""),
+                    newest.get("ota_version", ""),
+                    newest.get("region", ""),
+                    newest.get("security_patch", ""),
+                    f"history/{brand}/{model}.json",
+                ]
+            )
+
             for b in builds:
                 rows.append(
                     [
                         brand,
-                        doc.get("model", p.stem),
-                        doc.get("market_name", ""),
+                        model,
+                        market_name,
                         b.get("region", ""),
                         b.get("version_name", ""),
                         b.get("ota_version", ""),
@@ -164,23 +203,74 @@ def regenerate_indexes(root: Path) -> dict[str, int]:
                 )
 
     rows.sort(key=lambda r: (r[0], r[1], r[3], r[5]), reverse=False)
-    csv_path = root / "history_index.csv"
-    with csv_path.open("w", encoding="utf-8", newline="") as fh:
+    model_rows.sort(key=lambda r: (r[0], r[1]))
+
+    index_dir = root / "index"
+    index_dir.mkdir(parents=True, exist_ok=True)
+    models_csv_path = index_dir / "models.csv"
+    with models_csv_path.open("w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(
             [
-                "brand", "model", "market_name", "region", "version_name",
-                "ota_version", "android_version", "os_version", "security_patch",
-                "size_bytes", "source", "first_seen_utc", "url",
+                "brand", "model", "market_name", "build_count",
+                "latest_version", "latest_ota_version", "latest_region",
+                "last_patch", "json_path",
             ]
         )
-        w.writerows(rows)
+        w.writerows(model_rows)
+
+    updated_utc = _utc_now()
+    cat = load_json(root / "catalog" / "devices.json", {})
+    docs_data_dir = root / "docs" / "data"
+    docs_data_dir.mkdir(parents=True, exist_ok=True)
+
+    all_payload = {
+        "updated_utc": updated_utc,
+        "total_devices": int(cat.get("total_devices", 0)),
+        "models_with_history": models_with_history,
+        "total_builds": len(rows),
+        "by_brand": dict(sorted(by_brand.items())),
+        "cols": [
+            "brand", "model", "market_name", "region", "version_name",
+            "ota_version", "android_version", "os_version", "security_patch",
+            "size_bytes", "source", "first_seen_utc", "url",
+        ],
+        "rows": rows,
+    }
+    (docs_data_dir / "all.json").write_text(
+        json.dumps(all_payload, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
+
+    device_rows = [
+        [
+            d.get("brand", ""),
+            d.get("model", ""),
+            d.get("market_name", ""),
+            d.get("scope", ""),
+            d.get("regions", []),
+            d.get("sources", []),
+            build_count_by_model.get(str(d.get("model", "")).upper(), 0),
+        ]
+        for d in (cat.get("devices") or [])
+    ]
+    devices_payload = {
+        "updated_utc": updated_utc,
+        "total_devices": len(device_rows),
+        "counts_by_brand": cat.get("counts_by_brand", {}),
+        "cols": ["brand", "model", "market_name", "scope", "regions", "sources", "build_count"],
+        "rows": device_rows,
+    }
+    (docs_data_dir / "devices.json").write_text(
+        json.dumps(devices_payload, ensure_ascii=False, separators=(",", ":")) + "\n",
+        encoding="utf-8",
+    )
 
     stats = {
         "models_with_history": models_with_history,
         "total_builds": len(rows),
         "by_brand": dict(sorted(by_brand.items())),
-        "updated_utc": _utc_now(),
+        "updated_utc": updated_utc,
     }
     _update_readme_stats(root / "README.md", root / "catalog" / "devices.json", stats)
     return stats
@@ -544,7 +634,7 @@ def _write_summary(title: str, lines: list[str]) -> None:
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Maintain permanent OPPO/realme/OnePlus OTA link database.")
     p.add_argument("--root", default=".", help="Repository root containing catalog/, history/, state.json")
-    p.add_argument("--mode", required=True, choices=("fast", "discover", "backfill-ds", "merge-shards", "record", "lookup"))
+    p.add_argument("--mode", required=True, choices=("fast", "discover", "backfill-ds", "merge-shards", "record", "reindex", "lookup"))
     p.add_argument("--brand", default="all", choices=("all", "realme", "oppo", "oneplus"))
     p.add_argument("--models", default="", help="Optional comma-separated model filter (e.g. RMX3844,RMX5210)")
     p.add_argument("--shard", default="0/1", help="Shard spec I/N for discover mode")
@@ -595,6 +685,11 @@ def main(argv: list[str] | None = None) -> int:
         stats = regenerate_indexes(root)
         _write_summary("danielspringer.at Backfill", [f"New links added: `{added}`", f"Total archived: `{stats['total_builds']}`"])
         print(f"Backfill added: {added} | Total archived: {stats['total_builds']}")
+        return 0
+
+    if args.mode == "reindex":
+        stats = regenerate_indexes(root)
+        print(f"Reindexed: {stats['models_with_history']} model(s), {stats['total_builds']} build(s)")
         return 0
 
     if args.mode == "record":

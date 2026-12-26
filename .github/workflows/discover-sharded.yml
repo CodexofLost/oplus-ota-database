@@ -93,11 +93,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -z "$(git status --porcelain history state.json history_index.csv README.md)" ]; then
+          if [ -z "$(git status --porcelain history state.json index docs/data README.md)" ]; then
             echo "No new discovery updates."
             exit 0
           fi
-          git add history state.json history_index.csv README.md
-          git commit -m "data(discover): merge sharded OTA discovery results [skip ci]"
+          git add history state.json index docs/data README.md
+          git commit -m "data(discover): merge sharded OTA discovery results"
           git pull --rebase origin main
           git push origin main

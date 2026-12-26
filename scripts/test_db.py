@@ -12,6 +12,7 @@ from pathlib import Path
 SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
+import add_device as ad  # noqa: E402
 import sync_catalog as sc  # noqa: E402
 import watch_otas as wo  # noqa: E402
 
@@ -106,6 +107,103 @@ class TestSyncCatalog(unittest.TestCase):
         self.assertEqual(by_m["RMX3844"]["product_names"]["IN"], "RMX3844IN")
 
 
+    def test_manual_override_priority_and_exact_regions(self) -> None:
+        upstream = [
+            {
+                "brand": "realme",
+                "model": "RMX3844",
+                "market_name": "RMX3844",
+                "scope": "global",
+                "regions": ["IN"],
+                "product_names": {"IN": "RMX3844OLD"},
+                "sources": ["ota-pulse"],
+            }
+        ]
+        manual = [
+            {
+                "brand": "realme",
+                "model": "RMX3844",
+                "market_name": "realme P1 Pro 5G",
+                "scope": "global",
+                "regions": ["IN", "ID"],
+                "product_names": {"IN": "RMX3844IN"},
+                "default_letters": ["F", "C"],
+            },
+            {
+                "brand": "oppo",
+                "model": "NEWX99",
+                "market_name": "OPPO Concept X",
+                "scope": "cn",
+                "regions": ["CN"],
+                "product_names": {"CN": "NEWX99CN"},
+            },
+        ]
+        merged = sc.merge_entries(upstream, expand_all_regions=True, manual_devices=manual)
+        by_m = {d["model"]: d for d in merged}
+        self.assertEqual(by_m["RMX3844"]["regions"], ["IN", "ID"])
+        self.assertEqual(by_m["RMX3844"]["product_names"]["IN"], "RMX3844IN")
+        self.assertEqual(by_m["RMX3844"]["market_name"], "realme P1 Pro 5G")
+        self.assertEqual(by_m["RMX3844"]["default_letters"], ["F", "C"])
+        self.assertIn("manual", by_m["RMX3844"]["sources"])
+        self.assertIn("ota-pulse", by_m["RMX3844"]["sources"])
+        # Custom naming scheme bypassed 2021+ heuristic filter
+        self.assertIn("NEWX99", by_m)
+        self.assertEqual(by_m["NEWX99"]["regions"], ["CN"])
+        self.assertEqual(by_m["NEWX99"]["sources"], ["manual"])
+
+
+class TestAddDevice(unittest.TestCase):
+    def test_regions_and_product_names_parsing(self) -> None:
+        self.assertEqual(ad.parse_regions_spec("auto", "cn"), ["CN"])
+        self.assertIn("IN", ad.parse_regions_spec("auto", "global"))
+        self.assertNotIn("CN", ad.parse_regions_spec("auto", "global"))
+        self.assertIn("CN", ad.parse_regions_spec("auto", "both"))
+        self.assertEqual(ad.parse_regions_spec("gl,in,eu", "global"), ["IN", "EU", "GLO"])
+        with self.assertRaises(ValueError):
+            ad.parse_regions_spec("IN,MARS", "global")
+        self.assertEqual(
+            ad.parse_product_names_spec("in:RMX5090IN, gl:RMX5090GL"),
+            {"IN": "RMX5090IN", "GLO": "RMX5090GL"},
+        )
+        with self.assertRaises(ValueError):
+            ad.parse_product_names_spec("BADFORMAT")
+
+    def test_resolve_variants_and_upsert(self) -> None:
+        variants = ad.resolve_variants("RMX5090", ["IN", "EU", "SG"], {"SG": "RMX5090SG"})
+        by_r = {v["region"]: v for v in variants}
+        self.assertEqual(by_r["IN"]["product_name"], "RMX5090IN")
+        self.assertEqual(by_r["IN"]["origin"], "auto-suffix")
+        self.assertEqual(by_r["EU"]["product_name"], "RMX5090EEA")
+        self.assertEqual(by_r["SG"]["product_name"], "RMX5090SG")
+        self.assertEqual(by_r["SG"]["origin"], "override")
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "catalog").mkdir()
+            (root / "catalog" / "devices.json").write_text(
+                json.dumps({"schema_version": 1, "devices": []}),
+                encoding="utf-8",
+            )
+            entry, _ = ad.upsert_manual_device(
+                root,
+                brand="realme",
+                model="rmx5090",
+                market_name="realme GT 7 Pro Racing",
+                scope="global",
+                regions_spec="IN,EU,ID",
+                product_names_spec="IN:RMX5090IN",
+                notes="test entry",
+            )
+            self.assertEqual(entry["model"], "RMX5090")
+            manual_doc = json.loads((root / "catalog" / "manual_devices.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(manual_doc["devices"]), 1)
+            cat_doc = json.loads((root / "catalog" / "devices.json").read_text(encoding="utf-8"))
+            self.assertEqual(cat_doc["total_devices"], 1)
+            self.assertEqual(cat_doc["devices"][0]["regions"], ["IN", "EU", "ID"])
+            dev_idx = json.loads((root / "docs" / "data" / "devices.json").read_text(encoding="utf-8"))
+            self.assertEqual(dev_idx["total_devices"], 1)
+
+
 class TestWatchOtas(unittest.TestCase):
     def test_append_history_dedup_and_index(self) -> None:
         with tempfile.TemporaryDirectory() as td:
@@ -146,8 +244,13 @@ class TestWatchOtas(unittest.TestCase):
             stats = wo.regenerate_indexes(root)
             self.assertEqual(stats["models_with_history"], 1)
             self.assertEqual(stats["total_builds"], 1)
-            csv_txt = (root / "history_index.csv").read_text(encoding="utf-8")
-            self.assertIn("RMX3844_16.0.5.1301(EX01)", csv_txt)
+            self.assertFalse((root / "history_index.csv").exists())
+            models_csv = (root / "index" / "models.csv").read_text(encoding="utf-8")
+            self.assertIn("RMX3844_16.0.5.1301(EX01)", models_csv)
+            self.assertIn("history/realme/RMX3844.json", models_csv)
+            all_json = json.loads((root / "docs" / "data" / "all.json").read_text(encoding="utf-8"))
+            self.assertEqual(all_json["total_builds"], 1)
+            self.assertEqual(all_json["rows"][0][4], "RMX3844_16.0.5.1301(EX01)")
             self.assertIn("Total Archived OTA Links:** `1`", (root / "README.md").read_text(encoding="utf-8"))
 
     def test_parse_ds_releases(self) -> None:

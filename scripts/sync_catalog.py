@@ -231,7 +231,107 @@ def parse_certified_devices_json(raw_json: str) -> list[dict[str, Any]]:
     return out
 
 
-def merge_entries(records: list[dict[str, Any]], *, expand_all_regions: bool = True) -> list[dict[str, Any]]:
+def order_regions(regions: list[str] | set[str]) -> list[str]:
+    """Deduplicate and sort regions with priority markets first."""
+    priority = {r: i for i, r in enumerate(("IN", "CN", "EU", "GLO", "SG", "ID") + GLOBAL_REGIONS)}
+    return sorted({str(r).strip().upper() for r in regions if str(r).strip()}, key=lambda r: (priority.get(r, 999), r))
+
+
+def load_manual_devices(path: Path | None) -> list[dict[str, Any]]:
+    """Load persistent user-managed entries from ``catalog/manual_devices.json``."""
+    if path is None or not path.is_file():
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(data, list):
+        return [d for d in data if isinstance(d, dict) and d.get("model")]
+    return [d for d in (data.get("devices") or []) if isinstance(d, dict) and d.get("model")]
+
+
+def _apply_manual_to_device_list(
+    devices: list[dict[str, Any]],
+    manual_devices: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Overlay manual entries onto a normalized device list with highest priority.
+
+    - Explicit ``regions`` on a manual entry replace (never widen) upstream regions.
+    - Explicit ``product_names`` override upstream values per region.
+    - Manual entries bypass the 2021+ heuristic filter so new naming schemes work.
+    """
+    by_model = {d["model"].upper(): dict(d) for d in devices}
+    for m in manual_devices:
+        model = str(m.get("model") or "").strip().upper()
+        if not model:
+            continue
+        existing = by_model.get(model)
+        brand = str(m.get("brand") or (existing or {}).get("brand") or _normalize_brand(model, "oppo")).strip().lower()
+        name = str(m.get("market_name") or (existing or {}).get("market_name") or model).strip()
+        scope = str(m.get("scope") or (existing or {}).get("scope") or "global").strip().lower()
+        if m.get("regions"):
+            regions = order_regions(m["regions"])
+        elif existing and existing.get("regions"):
+            regions = order_regions(existing["regions"])
+        elif scope == "cn":
+            regions = ["CN"]
+        elif scope == "both":
+            regions = order_regions(["CN", *GLOBAL_REGIONS])
+        else:
+            regions = order_regions(list(GLOBAL_REGIONS))
+
+        pnames = dict((existing or {}).get("product_names") or {})
+        for rk, rv in (m.get("product_names") or {}).items():
+            if rv:
+                pnames[str(rk).strip().upper()] = str(rv).strip()
+
+        letters = [str(x).strip().upper() for x in (m.get("default_letters") or (existing or {}).get("default_letters") or DEFAULT_LETTERS) if str(x).strip()]
+        sources = sorted(set((existing or {}).get("sources") or []) | {"manual"})
+
+        entry: dict[str, Any] = {
+            "brand": brand,
+            "model": model,
+            "market_name": name,
+            "scope": scope,
+            "regions": regions,
+            "product_names": pnames,
+            "default_letters": letters,
+            "sources": sources,
+        }
+        if m.get("notes"):
+            entry["notes"] = str(m["notes"]).strip()
+        by_model[model] = entry
+
+    return [by_model[k] for k in sorted(by_model)]
+
+
+def apply_manual_overrides_to_catalog(
+    catalog_doc: dict[str, Any],
+    manual_devices: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """Re-apply ``manual_devices`` onto an existing catalog JSON document in place."""
+    devices = _apply_manual_to_device_list(catalog_doc.get("devices") or [], manual_devices)
+    by_brand: dict[str, int] = {}
+    by_scope: dict[str, int] = {}
+    for d in devices:
+        by_brand[d["brand"]] = by_brand.get(d["brand"], 0) + 1
+        by_scope[d["scope"]] = by_scope.get(d["scope"], 0) + 1
+    source_stats = dict(catalog_doc.get("source_stats") or {})
+    source_stats["manual"] = len(manual_devices)
+    return {
+        "schema_version": 1,
+        "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "total_devices": len(devices),
+        "counts_by_brand": dict(sorted(by_brand.items())),
+        "counts_by_scope": dict(sorted(by_scope.items())),
+        "source_stats": source_stats,
+        "devices": devices,
+    }
+
+
+def merge_entries(
+    records: list[dict[str, Any]],
+    *,
+    expand_all_regions: bool = True,
+    manual_devices: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
     """Deduplicate by ``model``, union sources/regions/product_names, and expand regions."""
     merged: dict[str, dict[str, Any]] = {}
     for rec in records:
@@ -282,9 +382,7 @@ def merge_entries(records: list[dict[str, Any]], *, expand_all_regions: bool = T
         elif not regions:
             regions.update(("IN", "EU", "GLO", "SG", "ID"))
 
-        # Order priority regions first so discovery finds major feeds quickly
-        priority = {r: i for i, r in enumerate(("IN", "CN", "EU", "GLO", "SG", "ID") + GLOBAL_REGIONS)}
-        ordered_regions = sorted(regions, key=lambda r: (priority.get(r, 999), r))
+        ordered_regions = order_regions(regions)
         final.append(
             {
                 "brand": cur["brand"],
@@ -297,11 +395,13 @@ def merge_entries(records: list[dict[str, Any]], *, expand_all_regions: bool = T
                 "sources": sorted(cur["sources"]),
             }
         )
+    if manual_devices:
+        final = _apply_manual_to_device_list(final, manual_devices)
     return final
 
 
-def build_catalog(*, expand_all_regions: bool = True) -> dict[str, Any]:
-    """Fetch all 3 upstream sources and build the consolidated catalog document."""
+def build_catalog(*, expand_all_regions: bool = True, manual_path: Path | None = None) -> dict[str, Any]:
+    """Fetch all 3 upstream sources, overlay manual devices, and build the catalog."""
     records: list[dict[str, Any]] = []
     source_stats: dict[str, int] = {}
 
@@ -328,7 +428,11 @@ def build_catalog(*, expand_all_regions: bool = True) -> dict[str, Any]:
     except Exception as exc:
         print(f"WARN: failed fetching certified-android-devices: {exc}", file=sys.stderr)
 
-    devices = merge_entries(records, expand_all_regions=expand_all_regions)
+    manual_devices = load_manual_devices(manual_path)
+    if manual_devices:
+        source_stats["manual"] = len(manual_devices)
+
+    devices = merge_entries(records, expand_all_regions=expand_all_regions, manual_devices=manual_devices)
     by_brand: dict[str, int] = {}
     by_scope: dict[str, int] = {}
     for d in devices:
@@ -349,11 +453,12 @@ def build_catalog(*, expand_all_regions: bool = True) -> dict[str, Any]:
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Sync 2021+ OPPO/realme/OnePlus device catalog.")
     p.add_argument("--out", default="catalog/devices.json", help="Output catalog JSON path")
+    p.add_argument("--manual", default="catalog/manual_devices.json", help="Persistent manual overrides JSON path")
     p.add_argument("--dry-run", action="store_true", help="Print summary without writing file")
     p.add_argument("--no-expand-regions", action="store_true", help="Only keep explicit OTA-Pulse/default regions")
     args = p.parse_args(argv)
 
-    catalog = build_catalog(expand_all_regions=not args.no_expand_regions)
+    catalog = build_catalog(expand_all_regions=not args.no_expand_regions, manual_path=Path(args.manual))
     print(f"Total 2021+ phone models: {catalog['total_devices']}")
     print(f"By brand: {catalog['counts_by_brand']}")
     print(f"By scope: {catalog['counts_by_scope']}")

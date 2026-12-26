@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>oplus-ota-database — OPPO, realme & OnePlus OTA Links</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+      --ok: #1a7f37;
+      --ok-soft: #dafbe1;
+      --warn: #9a6700;
+      --warn-soft: #fff8c5;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --radius: 10px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --border: #30363d;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --accent-soft: #1f334d;
+        --ok: #3fb950;
+        --ok-soft: #173422;
+        --warn: #d29922;
+        --warn-soft: #3a2b10;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 16px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 1.35rem; margin: 0; }
+    .sub { color: var(--muted); font-size: 0.88rem; margin: 2px 0 0; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      font-size: 0.82rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 7px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .btn-primary:hover { filter: brightness(1.08); color: #fff; }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .pill b { color: var(--text); }
+    .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+    .tab {
+      padding: 7px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: minmax(200px, 1fr) repeat(3, auto);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 780px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+      .controls input { grid-column: 1 / -1; }
+    }
+    input, select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.88rem;
+    }
+    input:focus, select:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      white-space: nowrap;
+    }
+    th {
+      background: var(--bg);
+      font-weight: 600;
+      position: sticky;
+      top: 0;
+    }
+    tr:last-child td { border-bottom: none; }
+    td.wrap-cell { white-space: normal; min-width: 160px; max-width: 340px; }
+    .mono { font-family: var(--mono); font-size: 0.78rem; }
+    .badge {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin: 1px 2px 1px 0;
+    }
+    .badge-ok { background: var(--ok-soft); color: var(--ok); }
+    .badge-warn { background: var(--warn-soft); color: var(--warn); }
+    .badge-muted { background: var(--bg); color: var(--muted); border: 1px solid var(--border); }
+    .actions { display: flex; gap: 4px; }
+    .act {
+      padding: 3px 7px;
+      font-size: 0.74rem;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .act:hover { border-color: var(--accent); color: var(--accent); }
+    .pager {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+    }
+    .empty { padding: 28px; text-align: center; color: var(--muted); }
+    #toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--text);
+      color: var(--bg);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    #toast.show { opacity: 1; }
+    footer {
+      margin-top: 16px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>oplus-ota-database</h1>
+        <p class="sub">Permanent official OPPO, realme &amp; OnePlus OTA links — metadata only, zero binaries</p>
+      </div>
+      <div class="links">
+        <a class="btn btn-primary" href="https://github.com/CodexofLost/oplus-ota-database/actions/workflows/add-device.yml" target="_blank" rel="noopener">+ Add Device</a>
+        <a class="btn" href="https://github.com/CodexofLost/oplus-ota-database/blob/main/index/models.csv" target="_blank" rel="noopener">models.csv</a>
+        <a class="btn" href="https://github.com/CodexofLost/oplus-ota-database" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </header>
+
+    <div class="stats" id="stats">
+      <span class="pill">Loading database index…</span>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" id="tab-otas" type="button">Archived OTAs</button>
+      <button class="tab" id="tab-devices" type="button">Tracked Devices</button>
+    </div>
+
+    <section class="panel" id="panel-otas">
+      <div class="controls">
+        <input id="q-ota" type="search" placeholder="Search model, phone name, version, OTA build, patch, region…">
+        <select id="f-brand"><option value="">All brands</option></select>
+        <select id="f-region"><option value="">All regions</option></select>
+        <select id="f-sort">
+          <option value="patch_desc">Sort: Newest patch</option>
+          <option value="seen_desc">Sort: Recently added</option>
+          <option value="model_asc">Sort: Model A–Z</option>
+          <option value="size_desc">Sort: Largest size</option>
+        </select>
+      </div>
+      <div class="meta-bar">
+        <span id="ota-count">0 matching links</span>
+        <label>Per page
+          <select id="ota-ps" style="width:auto;padding:4px 6px;">
+            <option value="50" selected>50</option>
+            <option value="100">100</option>
+            <option value="200">200</option>
+          </select>
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Device Name</th>
+              <th>Region</th>
+              <th>Version</th>
+              <th>OTA Build</th>
+              <th>Patch</th>
+              <th>Size</th>
+              <th>Source</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="ota-tbody">
+            <tr><td colspan="9" class="empty">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <button class="btn" id="ota-prev" type="button">← Prev</button>
+        <span id="ota-page-info">Page 1 / 1</span>
+        <button class="btn" id="ota-next" type="button">Next →</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-devices" hidden>
+      <div class="controls">
+        <input id="q-dev" type="search" placeholder="Search model, phone name, country code, or 'manual'…">
+        <select id="d-brand"><option value="">All brands</option></select>
+        <select id="d-scope">
+          <option value="">All scopes</option>
+          <option value="global">Global</option>
+          <option value="cn">China (CN)</option>
+          <option value="both">Global + CN</option>
+        </select>
+        <select id="d-status">
+          <option value="">All devices</option>
+          <option value="with">With OTA links</option>
+          <option value="empty">No links yet</option>
+          <option value="manual">Manually added</option>
+        </select>
+      </div>
+      <div class="meta-bar">
+        <span id="dev-count">0 matching devices</span>
+        <span style="font-size:0.78rem;">Missing a model or wrong countries? Use <a href="https://github.com/CodexofLost/oplus-ota-database/actions/workflows/add-device.yml" target="_blank" rel="noopener">Add Device workflow</a>.</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Brand</th>
+              <th>Model</th>
+              <th>Device Name</th>
+              <th>Scope</th>
+              <th>Possible Regions</th>
+              <th>Sources</th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody id="dev-tbody">
+            <tr><td colspan="7" class="empty">Open tab to load devices…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <button class="btn" id="dev-prev" type="button">← Prev</button>
+        <span id="dev-page-info">Page 1 / 1</span>
+        <button class="btn" id="dev-next" type="button">Next →</button>
+      </div>
+    </section>
+
+    <footer>
+      Canonical JSON lives under <a href="https://github.com/CodexofLost/oplus-ota-database/tree/main/history" target="_blank" rel="noopener">history/&lt;brand&gt;/&lt;model&gt;.json</a> ·
+      Manual overrides in <a href="https://github.com/CodexofLost/oplus-ota-database/blob/main/catalog/manual_devices.json" target="_blank" rel="noopener">catalog/manual_devices.json</a>
+    </footer>
+  </div>
+  <div id="toast"></div>
+
+  <script>
+    (() => {
+      const REPO = "https://github.com/CodexofLost/oplus-ota-database/blob/main";
+      const EXTRACTOR = "CodexofLost/oplus-ota-extractor";
+      const $ = (id) => document.getElementById(id);
+      const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => (
+        { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+      ));
+      const fmtSize = (n) => {
+        const b = Number(n) || 0;
+        if (b <= 0) return "—";
+        const gb = b / (1024 ** 3);
+        return gb >= 1 ? gb.toFixed(2) + " GB" : (b / (1024 ** 2)).toFixed(0) + " MB";
+      };
+      const shellQuote = (s) => "'" + String(s ?? "").replace(/'/g, "'\\''") + "'";
+      const toast = (msg) => {
+        const el = $("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toast._t);
+        toast._t = setTimeout(() => el.classList.remove("show"), 1800);
+      };
+      const copy = async (text, label) => {
+        try {
+          await navigator.clipboard.writeText(text);
+          toast(`Copied ${label}`);
+        } catch {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+          toast(`Copied ${label}`);
+        }
+      };
+
+      const state = {
+        all: null,
+        filteredOtas: [],
+        otaPage: 1,
+        otaPageSize: 50,
+        devs: null,
+        filteredDevs: [],
+        devPage: 1,
+        devPageSize: 50,
+      };
+
+      // Row indices for docs/data/all.json:
+      // 0:brand 1:model 2:market_name 3:region 4:version_name 5:ota_version
+      // 6:android_version 7:os_version 8:security_patch 9:size_bytes 10:source 11:first_seen_utc 12:url
+      function populateSelect(sel, values, labelAll) {
+        sel.innerHTML = `<option value="">${esc(labelAll)}</option>` +
+          values.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join("");
+      }
+
+      function renderStats(data) {
+        const byBrand = Object.entries(data.by_brand || {})
+          .map(([k, v]) => `${k}: <b>${v}</b>`).join(" · ");
+        $("stats").innerHTML = [
+          `<span class="pill">Tracked Devices: <b>${data.total_devices}</b></span>`,
+          `<span class="pill">Models w/ Links: <b>${data.models_with_history}</b></span>`,
+          `<span class="pill">Archived OTAs: <b>${data.total_builds}</b>${byBrand ? " (" + byBrand + ")" : ""}</span>`,
+          `<span class="pill">Updated: <b>${esc((data.updated_utc || "").replace("T", " ").replace("Z", " UTC"))}</b></span>`,
+        ].join("");
+      }
+
+      function filterOtas() {
+        if (!state.all) return;
+        const q = $("q-ota").value.trim().toLowerCase();
+        const terms = q ? q.split(/\s+/) : [];
+        const brand = $("f-brand").value;
+        const region = $("f-region").value;
+        const sort = $("f-sort").value;
+
+        const out = state.all.rows.filter((r) => {
+          if (brand && r[0] !== brand) return false;
+          if (region && r[3] !== region) return false;
+          if (terms.length) {
+            const hay = `${r[0]} ${r[1]} ${r[2]} ${r[3]} ${r[4]} ${r[5]} ${r[6]} ${r[8]} ${r[10]}`.toLowerCase();
+            for (const t of terms) if (!hay.includes(t)) return false;
+          }
+          return true;
+        });
+
+        out.sort((a, b) => {
+          if (sort === "seen_desc") return (b[11] || "").localeCompare(a[11] || "");
+          if (sort === "model_asc") return a[1].localeCompare(b[1]) || a[3].localeCompare(b[3]) || b[5].localeCompare(a[5]);
+          if (sort === "size_desc") return (Number(b[9]) || 0) - (Number(a[9]) || 0);
+          return (b[8] || "").localeCompare(a[8] || "") || (b[5] || "").localeCompare(a[5] || "");
+        });
+
+        state.filteredOtas = out;
+        state.otaPage = 1;
+        renderOtas();
+      }
+
+      function renderOtas() {
+        const rows = state.filteredOtas;
+        const ps = state.otaPageSize;
+        const pages = Math.max(1, Math.ceil(rows.length / ps));
+        state.otaPage = Math.min(Math.max(1, state.otaPage), pages);
+        const start = (state.otaPage - 1) * ps;
+        const slice = rows.slice(start, start + ps);
+
+        $("ota-count").textContent = `${rows.length.toLocaleString()} matching link${rows.length === 1 ? "" : "s"}`;
+        $("ota-page-info").textContent = `Page ${state.otaPage} / ${pages}`;
+        $("ota-prev").disabled = state.otaPage <= 1;
+        $("ota-next").disabled = state.otaPage >= pages;
+
+        if (!slice.length) {
+          $("ota-tbody").innerHTML = `<tr><td colspan="9" class="empty">No matching OTA links found.</td></tr>`;
+          return;
+        }
+        $("ota-tbody").innerHTML = slice.map((r, i) => {
+          const idx = start + i;
+          const jsonUrl = `${REPO}/history/${encodeURIComponent(r[0])}/${encodeURIComponent(r[1])}.json`;
+          const ver = r[4] || r[5] || "—";
+          return `<tr>
+            <td><span class="mono"><b>${esc(r[1])}</b></span><div class="badge badge-muted">${esc(r[0])}</div></td>
+            <td class="wrap-cell">${esc(r[2] || "—")}</td>
+            <td><span class="badge">${esc(r[3])}</span></td>
+            <td class="mono">${esc(ver)}</td>
+            <td class="mono" style="color:var(--muted)">${esc(r[5] || "—")}</td>
+            <td class="mono">${esc(r[8] || "—")}</td>
+            <td class="mono">${esc(fmtSize(r[9]))}</td>
+            <td><span class="badge badge-muted">${esc(r[10] || "—")}</span></td>
+            <td>
+              <div class="actions">
+                <button class="act" data-act="url" data-i="${idx}" type="button">Copy URL</button>
+                <button class="act" data-act="cli" data-i="${idx}" type="button">Copy CLI</button>
+                <a class="act" href="${jsonUrl}" target="_blank" rel="noopener">JSON</a>
+              </div>
+            </td>
+          </tr>`;
+        }).join("");
+      }
+
+      // Row indices for docs/data/devices.json:
+      // 0:brand 1:model 2:market_name 3:scope 4:regions[] 5:sources[] 6:build_count
+      function filterDevs() {
+        if (!state.devs) return;
+        const q = $("q-dev").value.trim().toLowerCase();
+        const terms = q ? q.split(/\s+/) : [];
+        const brand = $("d-brand").value;
+        const scope = $("d-scope").value;
+        const status = $("d-status").value;
+
+        const out = state.devs.rows.filter((r) => {
+          if (brand && r[0] !== brand) return false;
+          if (scope && r[3] !== scope) return false;
+          if (status === "with" && r[6] <= 0) return false;
+          if (status === "empty" && r[6] > 0) return false;
+          if (status === "manual" && !(r[5] || []).includes("manual")) return false;
+          if (terms.length) {
+            const hay = `${r[0]} ${r[1]} ${r[2]} ${r[3]} ${(r[4] || []).join(" ")} ${(r[5] || []).join(" ")}`.toLowerCase();
+            for (const t of terms) if (!hay.includes(t)) return false;
+          }
+          return true;
+        });
+
+        state.filteredDevs = out;
+        state.devPage = 1;
+        renderDevs();
+      }
+
+      function renderDevs() {
+        const rows = state.filteredDevs;
+        const ps = state.devPageSize;
+        const pages = Math.max(1, Math.ceil(rows.length / ps));
+        state.devPage = Math.min(Math.max(1, state.devPage), pages);
+        const start = (state.devPage - 1) * ps;
+        const slice = rows.slice(start, start + ps);
+
+        $("dev-count").textContent = `${rows.length.toLocaleString()} matching device${rows.length === 1 ? "" : "s"}`;
+        $("dev-page-info").textContent = `Page ${state.devPage} / ${pages}`;
+        $("dev-prev").disabled = state.devPage <= 1;
+        $("dev-next").disabled = state.devPage >= pages;
+
+        if (!slice.length) {
+          $("dev-tbody").innerHTML = `<tr><td colspan="7" class="empty">No matching devices found.</td></tr>`;
+          return;
+        }
+        $("dev-tbody").innerHTML = slice.map((r) => {
+          const regs = (r[4] || []).map((x) => `<span class="badge badge-muted">${esc(x)}</span>`).join("");
+          const srcs = (r[5] || []).map((x) =>
+            `<span class="badge ${x === "manual" ? "badge-warn" : "badge-muted"}">${esc(x)}</span>`
+          ).join("");
+          const linkCell = r[6] > 0
+            ? `<a class="badge badge-ok" style="text-decoration:none" href="${REPO}/history/${encodeURIComponent(r[0])}/${encodeURIComponent(r[1])}.json" target="_blank" rel="noopener">${r[6]} link${r[6] === 1 ? "" : "s"}</a>`
+            : `<span style="color:var(--muted)">0</span>`;
+          return `<tr>
+            <td>${esc(r[0])}</td>
+            <td class="mono"><b>${esc(r[1])}</b></td>
+            <td class="wrap-cell">${esc(r[2] || "—")}</td>
+            <td><span class="badge">${esc(r[3])}</span></td>
+            <td class="wrap-cell">${regs || "—"}</td>
+            <td class="wrap-cell">${srcs || "—"}</td>
+            <td>${linkCell}</td>
+          </tr>`;
+        }).join("");
+      }
+
+      async function loadDevices() {
+        if (state.devs) return;
+        const res = await fetch("data/devices.json");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        state.devs = data;
+        const brands = [...new Set(data.rows.map((r) => r[0]))].sort();
+        populateSelect($("d-brand"), brands, "All brands");
+        filterDevs();
+      }
+
+      function debounce(fn, ms = 120) {
+        let t;
+        return () => { clearTimeout(t); t = setTimeout(fn, ms); };
+      }
+
+      $("ota-tbody").addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-act]");
+        if (!btn) return;
+        const r = state.filteredOtas[Number(btn.dataset.i)];
+        if (!r) return;
+        if (btn.dataset.act === "url") {
+          copy(r[12], "permanent URL");
+        } else if (btn.dataset.act === "cli") {
+          const target = r[4] || r[5];
+          const cmd = target
+            ? `gh workflow run extract-ota.yml -R ${EXTRACTOR} -f device_model=${shellQuote(r[1])} -f device_region=${shellQuote(r[3])} -f target_version=${shellQuote(target)}`
+            : `gh workflow run extract-ota.yml -R ${EXTRACTOR} -f ota_url=${shellQuote(r[12])}`;
+          copy(cmd, "gh command");
+        }
+      });
+
+      $("tab-otas").addEventListener("click", () => {
+        $("tab-otas").classList.add("active");
+        $("tab-devices").classList.remove("active");
+        $("panel-otas").hidden = false;
+        $("panel-devices").hidden = true;
+      });
+      $("tab-devices").addEventListener("click", () => {
+        $("tab-devices").classList.add("active");
+        $("tab-otas").classList.remove("active");
+        $("panel-devices").hidden = false;
+        $("panel-otas").hidden = true;
+        loadDevices().catch((err) => {
+          $("dev-tbody").innerHTML = `<tr><td colspan="7" class="empty">Failed to load devices: ${esc(err.message)}</td></tr>`;
+        });
+      });
+
+      $("q-ota").addEventListener("input", debounce(filterOtas));
+      $("f-brand").addEventListener("change", filterOtas);
+      $("f-region").addEventListener("change", filterOtas);
+      $("f-sort").addEventListener("change", filterOtas);
+      $("ota-ps").addEventListener("change", (e) => {
+        state.otaPageSize = Number(e.target.value) || 50;
+        state.otaPage = 1;
+        renderOtas();
+      });
+      $("ota-prev").addEventListener("click", () => { state.otaPage--; renderOtas(); window.scrollTo(0, 0); });
+      $("ota-next").addEventListener("click", () => { state.otaPage++; renderOtas(); window.scrollTo(0, 0); });
+
+      $("q-dev").addEventListener("input", debounce(filterDevs));
+      $("d-brand").addEventListener("change", filterDevs);
+      $("d-scope").addEventListener("change", filterDevs);
+      $("d-status").addEventListener("change", filterDevs);
+      $("dev-prev").addEventListener("click", () => { state.devPage--; renderDevs(); window.scrollTo(0, 0); });
+      $("dev-next").addEventListener("click", () => { state.devPage++; renderDevs(); window.scrollTo(0, 0); });
+
+      fetch("data/all.json")
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          state.all = data;
+          renderStats(data);
+          populateSelect($("f-brand"), [...new Set(data.rows.map((r) => r[0]))].sort(), "All brands");
+          populateSelect($("f-region"), [...new Set(data.rows.map((r) => r[3]))].sort(), "All regions");
+          filterOtas();
+        })
+        .catch((err) => {
+          $("stats").innerHTML = `<span class="pill">Error loading index</span>`;
+          $("ota-tbody").innerHTML = `<tr><td colspan="9" class="empty">Failed to load data/all.json: ${esc(err.message)}</td></tr>`;
+        });
+    })();
+  </script>
+</body>
+</html>
