@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-26T14:06:37Z",
-  "total_devices": 641,
+  "updated_utc": "2026-12-26T16:14:56Z",
+  "total_devices": 649,
   "counts_by_brand": {
-    "oneplus": 118,
+    "oneplus": 125,
     "oppo": 273,
-    "realme": 250
+    "realme": 251
   },
   "counts_by_scope": {
-    "both": 7,
-    "cn": 215,
-    "global": 419
+    "both": 8,
+    "cn": 219,
+    "global": 422
   },
   "source_stats": {
     "ota-pulse:realme": 110,
@@ -21,7 +21,8 @@
     "mobilemodels:oneplus:both": 118,
     "mobilemodels:realme:global": 200,
     "mobilemodels:realme:cn": 83,
-    "certified": 702
+    "certified": 702,
+    "manual": 8
   },
   "devices": [
     {
@@ -10124,6 +10125,126 @@
       ]
     },
     {
+      "brand": "oneplus",
+      "model": "OPD2203",
+      "market_name": "OnePlus Pad",
+      "scope": "global",
+      "regions": [
+        "IN",
+        "EU",
+        "GLO"
+      ],
+      "product_names": {
+        "EU": "OPD2203EEA",
+        "IN": "OPD2203"
+      },
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (tablet)"
+    },
+    {
+      "brand": "oneplus",
+      "model": "OPD2403",
+      "market_name": "OnePlus Pad 2",
+      "scope": "global",
+      "regions": [
+        "IN",
+        "EU",
+        "GLO"
+      ],
+      "product_names": {
+        "IN": "OPD2403IN",
+        "EU": "OPD2403EEA"
+      },
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (tablet)"
+    },
+    {
+      "brand": "oneplus",
+      "model": "OPD2404",
+      "market_name": "OnePlus Pad Pro",
+      "scope": "cn",
+      "regions": [
+        "CN"
+      ],
+      "product_names": {},
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (tablet)"
+    },
+    {
+      "brand": "oneplus",
+      "model": "OPD2413",
+      "market_name": "OnePlus Pad 2 Pro",
+      "scope": "cn",
+      "regions": [
+        "CN"
+      ],
+      "product_names": {},
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (tablet)"
+    },
+    {
+      "brand": "oneplus",
+      "model": "OPD2415",
+      "market_name": "OnePlus Pad 3",
+      "scope": "global",
+      "regions": [
+        "IN",
+        "EU",
+        "GLO"
+      ],
+      "product_names": {
+        "IN": "OPD2415IN",
+        "EU": "OPD2415EEA"
+      },
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (tablet)"
+    },
+    {
       "brand": "oppo",
       "model": "PFCM00",
       "market_name": "OPPO Reno7 SE",
@@ -10793,6 +10914,29 @@
       ]
     },
     {
+      "brand": "oneplus",
+      "model": "PHK110YS",
+      "market_name": "OnePlus 11R/Ace 2 (Genshin Impact)",
+      "scope": "cn",
+      "regions": [
+        "CN"
+      ],
+      "product_names": {
+        "CN": "PHK110"
+      },
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (Genshin Impact edition)"
+    },
+    {
       "brand": "oppo",
       "model": "PHM110",
       "market_name": "OPPO Reno9",
@@ -11153,6 +11297,29 @@
         "mobilemodels",
         "ota-pulse"
       ]
+    },
+    {
+      "brand": "oneplus",
+      "model": "PJE110YS",
+      "market_name": "OnePlus 12R/Ace 3 (Genshin Impact)",
+      "scope": "cn",
+      "regions": [
+        "CN"
+      ],
+      "product_names": {
+        "CN": "PJE110"
+      },
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (Genshin Impact edition)"
     },
     {
       "brand": "oneplus",
@@ -12879,6 +13046,36 @@
         "certified",
         "mobilemodels"
       ]
+    },
+    {
+      "brand": "realme",
+      "model": "RMX2202",
+      "market_name": "realme GT 5G",
+      "scope": "both",
+      "regions": [
+        "CN",
+        "IN",
+        "EU",
+        "TH",
+        "TW",
+        "RU"
+      ],
+      "product_names": {
+        "EU": "RMX2202EEA",
+        "RU": "RMX2202RU",
+        "IN": "RMX2202"
+      },
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "sources": [
+        "manual"
+      ],
+      "notes": "From OTA-Pulse (2021 flagship)"
     },
     {
       "brand": "realme",
