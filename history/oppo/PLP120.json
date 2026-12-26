@@ -1,0 +1,77 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "0fcd52b9b2870bbc6637511ee9043427",
+      "os_version": "",
+      "ota_version": "PLP120_11.C.45_1450_202612030015",
+      "region": "CN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 10128874484,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=52d00013bc5030a2c367e0afbfaae8e2&p=a6c78fdd3657888a3acedead469c64629f76f4e6426754f6d4bc5aebc37e0492efec64dce7293476b469d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b10d62b350d39017fff614e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=6ef1543f6d34fb3c0ba92e1048e39dfc",
+      "version_name": "PLP120_17.0.2.301(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "718b018521b42342f3b10516cfd27638",
+      "os_version": "",
+      "ota_version": "PLP120_11.C.43_1430_202611042323",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 10001535913,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=e9ba385237ba0ff7c95876f9255de3b4&p=a6c78fdd3654888a3cce8ba914cd65659273ace0196154a2d7bb03eac27a0396beee36d9b47c662fbe3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aebdb8a350d39017fff33ec&taste=1&supportDLTaste=0&mode=1&tr=manual&s=222dccbe1438d95fb1b6d12a369cd12d",
+      "version_name": "PLP120_17.0.1.201(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "06d4c15bf656b0a31b115365eb02ab16",
+      "os_version": "",
+      "ota_version": "PLP120_11.C.41_1410_202610051652",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9904491379,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=7e63436a6e94f6c87b81bcafb2523eab&p=a6c78fdd3655888a3cce88fd439f396dc524aeb5496654a582bd00b0c37d03c6eaba61ddee2e332eb569d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac441eb92ce7c01836a7bf3&taste=1&supportDLTaste=0&mode=1&tr=manual&s=671cf162b26a9e80fa07996422463712",
+      "version_name": "PLP120_17.0.0.109(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "d901ce4037a945509ff897f99ba966fb",
+      "os_version": "",
+      "ota_version": "PLP120_11.C.40_1400_202609240646",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9901070413,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=a80726e87e5746e0ea4d927a186fec07&p=a6c78fdd375c88883dce89ab479937309222fbe11b6254ff8cbb00ec957d0795e3ba67d2b5296125b83fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab48c9592ce7c01836a734c&taste=1&supportDLTaste=0&mode=1&tr=manual&s=c934b1f52b4884231196ba3a7fca6531",
+      "version_name": "PLP120_17.0.0.108(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "5edc06a3ecda9a130e82551172764251",
+      "os_version": "",
+      "ota_version": "PLP120_11.A.40_0400_202607300000",
+      "region": "CN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9650739113,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=15b6a68d26fab67ae51f0a0c15dd1703&p=a6c78fdd3752888939ced4af16c93331c676feb51b3354f383ec03b8c379079be2ec30dbe6786127ba6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ac95776d168017f1d6ee3&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2a5b74fd53f2b6799631d2642aa92551",
+      "version_name": "PLP120_16.0.10.500(CN01)"
+    }
+  ],
+  "market_name": "OPPO Find N6 卫星通信版",
+  "model": "PLP120"
+}

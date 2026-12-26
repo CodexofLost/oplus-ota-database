@@ -1,0 +1,91 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:41:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "4ae9439d37ca0931bde305cf568180ff",
+      "os_version": "",
+      "ota_version": "CPH2765_11.A.40_0400_202608031322",
+      "region": "TW",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9802821626,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=02aba45941f9b0b1c96f36791f816633&p=f088224e00631388a0bcc7011067d461412d45c77f36c0bd2c12c7859f90833241b06718fb017fb6435f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a882b8476d168017ee7cbb9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=dedb1faad1ddd40bdfaf3af20439b2b5",
+      "version_name": "CPH2765_16.0.10.500(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:41:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "1afc003fdb2606c482fc419cb21a0bc0",
+      "os_version": "",
+      "ota_version": "CPH2765_11.A.23_1230_202610181524",
+      "region": "TW",
+      "security_patch": "2026-10-01",
+      "size_bytes": 10041049085,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=fa457617f9ee762c05e2e114d1a18884&p=f088224e016b1389acbcc0561661de65147d19c52f65c0ef2d4cc6d39e96826311e3604af4577cbd450e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad4d0587d8131017f1573e4&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b9a2bc843c5bc96d6c29fb8bbbe5f358",
+      "version_name": "CPH2765_17.0.0.101(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:41:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "a837a9c58da76881f37802302e9fe020",
+      "os_version": "",
+      "ota_version": "CPH2765_11.A.40_0400_202608031322",
+      "region": "SG",
+      "security_patch": "2026-08-01",
+      "size_bytes": 10404763501,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f18b7a1e1a8fb044e2eac97d5c933e56&p=f088224e00631388a0bc900d1036d637472843952e37c0ef7f12c6d4cb9fd53f43e36744fc017cb54602452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a882b8492ce7c01836a42ff&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d95a25597fce5a7aeb3425a445def6f8",
+      "version_name": "CPH2765_16.0.10.500(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:41:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "2bf200262d88b094d2fcf12872899c5c",
+      "os_version": "",
+      "ota_version": "CPH2765_11.A.23_1230_202610181524",
+      "region": "SG",
+      "security_patch": "2026-10-01",
+      "size_bytes": 10445638489,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f2415ba5563577ccc964b8966b9dbbbb&p=f088224e016b1389acbcc254116fd134432842962d36c0ba7c1bc68398c280371be2674af50078b3130d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b03ea677d8131017f15b0df&taste=1&supportDLTaste=0&mode=1&tr=manual&s=0d0fbf1440979f6b7efd856dd5a7dde3",
+      "version_name": "CPH2765_17.0.0.101(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:41:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "",
+      "os_version": "",
+      "ota_version": "CPH2765_11.A.40_0400_202608031322",
+      "region": "APC",
+      "security_patch": "2026-08-01",
+      "size_bytes": 0,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=96e17c74d27bb4e78ee4042499afb549&p=f088224e00631388a0bcc60143338060437c17c52632c0bc2d1f9d87cb90873047e5364cff072ae1400e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a882b8292ce7c01836a42fd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ecbe77b0eee989395b31b43b4d6f9f65",
+      "version_name": "CPH2765_16.0.10.500(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:41:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "0b321eb8a69298a4847ed51d4bbe109b",
+      "os_version": "",
+      "ota_version": "CPH2765_11.A.23_1230_202610181524",
+      "region": "APC",
+      "security_patch": "2026-10-01",
+      "size_bytes": 9955677747,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=0eb3a666bc19114f1c662293c3269e3f&p=f088224e016b1389acbc9704433484684e2840c72863c0e97a4cc786cfc3d66343eb6245fd507db5170c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad4d057350d39017fff154e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=9f19a22a7a405eeac63f75da1f18addb",
+      "version_name": "CPH2765_17.0.0.101(EX01)"
+    }
+  ],
+  "market_name": "OPPO Find N6",
+  "model": "CPH2765"
+}

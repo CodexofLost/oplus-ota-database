@@ -1,0 +1,77 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:08Z",
+      "matched_mode": "danielspringer",
+      "md5": "5b48d4cff8c697abc2faf3c41e60aafb",
+      "os_version": "",
+      "ota_version": "PMK110_11.C.14_1140_202612141342",
+      "region": "CN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 9411365597,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=9c3697d1293a0dae0213cdfbf928d6fb&p=a6c78fdd3657888b3ccedaa843ce606dc325fbe8486e54f080ec5abe932e599be9b634ddb22c3172b538d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b212d16350d39017fff743d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=eac5ffe6cc412b913d7ce5051a9b8c79",
+      "version_name": "PMK110_17.0.2.300(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:08Z",
+      "matched_mode": "danielspringer",
+      "md5": "c1a2a4b0c2bc46cee6090acf085eb693",
+      "os_version": "",
+      "ota_version": "PMK110_11.C.13_1130_202611111851",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 9448356857,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=b6864a7fe3cbe83a03f5b1ccf3749632&p=a6c78fdd3654888b3bced9ad42ca6463c223f8e34e3254a384bb00ba9e2b0097e9ed36ddb67d3671b46ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6af57e9d7d8131017f159f1b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d466786ed10f2c66ad1208f149a7521c",
+      "version_name": "PMK110_17.0.1.200(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:08Z",
+      "matched_mode": "danielspringer",
+      "md5": "d6303fbe12c74fc1c2d94a3ec612d9f6",
+      "os_version": "",
+      "ota_version": "PMK110_11.C.12_1120_202610092206",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9350804642,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=eadb4260ad629b80d89200de93cb6818&p=a6c78fdd3655888b39ced8aa439e3230c422f9e5496254a3d4ef5beac52b5197eded36dfb17e6622e93ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac9acb692ce7c01836a8122&taste=1&supportDLTaste=0&mode=1&tr=manual&s=caa8b0436d7159fe00bb95c497587c96",
+      "version_name": "PMK110_17.0.0.101(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:08Z",
+      "matched_mode": "danielspringer",
+      "md5": "687404ac8783efcdb54729771e659bb4",
+      "os_version": "",
+      "ota_version": "PMK110_11.A.48_0480_202608061246",
+      "region": "CN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9052534323,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=e756d9fa7120e4f8ad6a9ee271efad49&p=a6c78fdd375d888a3fced4fa179a67639075a9b04c6554f685ba03bc90795593e3bc6a8aef703876b469d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a7426fc76d168017f1d76f8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2de729aa6c233224be6f1bc4e531ecbb",
+      "version_name": "PMK110_16.0.10.500(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:08Z",
+      "matched_mode": "danielspringer",
+      "md5": "f7c41946ddd03fe01417748c2663a46c",
+      "os_version": "",
+      "ota_version": "PMK110_11.A.47_0470_202607061424",
+      "region": "CN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 9021683054,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=42d9f8727dd7e287bf6ddb5dc474d55f&p=a6c78fdd3752888a3ece88fe139960619778fae24b3254a184e85aba9f7b52c1b8b964d9b5793424ee6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a60cc989e207b01827c873c&taste=1&supportDLTaste=0&mode=1&tr=manual&s=be7b9fdfcdb3c3c95311cb69891c861f",
+      "version_name": "PMK110_16.0.9.400(CN01)"
+    }
+  ],
+  "market_name": "OPPO Reno16 Pro",
+  "model": "PMK110"
+}

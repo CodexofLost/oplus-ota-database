@@ -1,0 +1,77 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:06Z",
+      "matched_mode": "danielspringer",
+      "md5": "31b54f67cc31adf7888aa6b686557cdf",
+      "os_version": "",
+      "ota_version": "PME110_11.C.24_1240_202612021730",
+      "region": "CN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 9761250350,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=cba1cd3bed392a9da5da78bc27f018b1&p=a6c78fdd3657888a3aced5fd41ca6266c126fbe14a3754f28cbd03bac02b58c0e9b665daef2c3320ee39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b10bec5350d39017fff60e5&taste=1&supportDLTaste=0&mode=1&tr=manual&s=dd2b68302dd983aff1e047df9f94fdac",
+      "version_name": "PME110_17.0.2.300(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:06Z",
+      "matched_mode": "danielspringer",
+      "md5": "870491c107f6d849307b4845ac441474",
+      "os_version": "",
+      "ota_version": "PME110_11.C.23_1230_202611040024",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 9784504677,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=a938fb63c859e562fa6722865882d590&p=a6c78fdd3654888a3dced5a64b9936379773a9b24a6e54a683eb5ab0977d03c6e8e934dcb47c3920bc6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6af2c6db7d8131017f159b15&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a81c5560a527e909a22184d1753b0146",
+      "version_name": "PME110_17.0.1.200(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:06Z",
+      "matched_mode": "danielspringer",
+      "md5": "6953af073f42992c7121531149506e75",
+      "os_version": "",
+      "ota_version": "PME110_11.C.22_1220_202610051628",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9740222570,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=fc8eb1f219318eff8c0dc039b804aa36&p=a6c78fdd3655888a3ccedbfe10cc34639472a9b24b6054ff8dba00ecc52c59c7eeb631d3e22b3873b53dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac3cb0492ce7c01836a7be0&taste=1&supportDLTaste=0&mode=1&tr=manual&s=7348702c8bcabdefb17e35ce3e43bec4",
+      "version_name": "PME110_17.0.0.103(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:06Z",
+      "matched_mode": "danielspringer",
+      "md5": "545591a1be068e93656753ec69bbbd03",
+      "os_version": "",
+      "ota_version": "PME110_11.C.21_1210_202609240710",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9741669086,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=ceaac2254e5a8928f151539596a57e35&p=a6c78fdd375c88883dceddae149e6063c222fee4423254a68cec5ab8c42e57c1efb665dcef2c3825b86ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab4872292ce7c01836a7332&taste=1&supportDLTaste=0&mode=1&tr=manual&s=280b30623eefec11ec01636f85dbcf89",
+      "version_name": "PME110_17.0.0.102(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:43:06Z",
+      "matched_mode": "danielspringer",
+      "md5": "fa8a6a88ad5e226a795240c1f2275da3",
+      "os_version": "",
+      "ota_version": "PME110_11.A.61_0610_202607292310",
+      "region": "CN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9368793566,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=29e3bf6994b555ffc4f6edd37e0b57c4&p=a6c78fdd3752888939ceddfe169d38659178ace71e3254f6d4e85bb0967b02c3b9ec31dbe2793774b432d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a75997792ce7c01806f5e0a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d84f584c7365d64fa019489fcc409392",
+      "version_name": "PME110_16.0.10.500(CN01)"
+    }
+  ],
+  "market_name": "OPPO Find X9s Pro",
+  "model": "PME110"
+}

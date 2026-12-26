@@ -1,0 +1,77 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "ccc6adcc1f63d8e5286417f421ff034a",
+      "os_version": "",
+      "ota_version": "PLP110_11.C.45_1450_202612030016",
+      "region": "CN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 10129415567,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=09a88ba3ff8568eb7eb7a4b3cf2d514c&p=a6c78fdd3657888a3aced5fa479c676d9072f5e31c6e54f78cbe03b99e7b0492edbc66d2b178322fe968d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b10d62b350d39017fff614c&taste=1&supportDLTaste=0&mode=1&tr=manual&s=39de2d966dc88f35c447827088b40ebb",
+      "version_name": "PLP110_17.0.2.301(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "335faa82e31703a1f7ff93f143cdeb21",
+      "os_version": "",
+      "ota_version": "PLP110_11.C.43_1430_202611042322",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 10000202283,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=8e1a449b9f5434972789c805c8c1d6ef&p=a6c78fdd3654888a3cce8ea941ce30669e25fbe01c6754f187b85bbf927b5693edb76788e5716120ec39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aebdb8a7d8131017f1592e0&taste=1&supportDLTaste=0&mode=1&tr=manual&s=7912f0d59c10e353afd802f031e65771",
+      "version_name": "PLP110_17.0.1.201(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "b204590ca1ea6c0fbf07c396fa07c3ad",
+      "os_version": "",
+      "ota_version": "PLP110_11.C.41_1410_202610051653",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9902437367,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=d6c9c6913f3ba902019ada167dfe268b&p=a6c78fdd3655888a3cce89a84197366d9675fae5496f54f0d4be5aeac5795995edbf678ee47e3723bc32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac441eb76d168017ee8039f&taste=1&supportDLTaste=0&mode=1&tr=manual&s=95659249c519fd7c17cd592ab800e214",
+      "version_name": "PLP110_17.0.0.109(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "bda6182c6484a30f582c3266060d89b8",
+      "os_version": "",
+      "ota_version": "PLP110_11.C.40_1400_202609240645",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9899177216,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=257e120a53bf1deaff707a34c402a1a7&p=a6c78fdd375c88883dcedba6459b63369e76fcb01b6754f581eb03bf9e7c02c1e8bf648ee07e3121b46dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab48c9492ce7c01836a734a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=82d9930ead5a50a9746c1ebde9dd8181",
+      "version_name": "PLP110_17.0.0.108(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:42:59Z",
+      "matched_mode": "danielspringer",
+      "md5": "33ba71c280c17f97bef82e75e6df9d18",
+      "os_version": "",
+      "ota_version": "PLP110_11.A.40_0400_202607292358",
+      "region": "CN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9645244860,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=a3221ee27eb2e23c20f8706dc07f9b30&p=a6c78fdd3752888939ce8eac4aca36619577fae64d6554f2d4ba00eac7215791bbea6addb12a3275be3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ac95792ce7c01806f53f4&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b01697063946bde50e1005be7dcfcd61",
+      "version_name": "PLP110_16.0.10.500(CN01)"
+    }
+  ],
+  "market_name": "OPPO Find N6",
+  "model": "PLP110"
+}
