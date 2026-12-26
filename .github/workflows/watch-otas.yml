@@ -1,0 +1,78 @@
+name: Watch OTAs
+
+on:
+  schedule:
+    - cron: "43 4 * * *"  # Daily 04:43 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Watch mode
+        required: false
+        default: fast
+        type: choice
+        options:
+          - fast
+          - backfill-ds
+      brand:
+        description: Brand filter
+        required: false
+        default: all
+        type: choice
+        options:
+          - all
+          - realme
+          - oppo
+          - oneplus
+      models:
+        description: Optional comma-separated model codes (e.g. RMX3844,RMX5210)
+        required: false
+        default: ""
+        type: string
+      max_models:
+        description: Max models for backfill-ds (0 = all)
+        required: false
+        default: "0"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oplus-ota-db-writer
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure cryptography is installed
+        run: |
+          if ! python3 -c "import cryptography" 2>/dev/null; then
+            python3 -m pip install --quiet cryptography
+          fi
+      - name: Run watch_otas.py
+        env:
+          MODE: ${{ inputs.mode || 'fast' }}
+          BRAND: ${{ inputs.brand || 'all' }}
+          MODELS: ${{ inputs.models || '' }}
+          MAX_MODELS: ${{ inputs.max_models || '0' }}
+        run: |
+          python3 scripts/watch_otas.py \
+            --root . \
+            --mode "$MODE" \
+            --brand "$BRAND" \
+            --models "$MODELS" \
+            --max-models "$MAX_MODELS"
+      - name: Commit updated history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain history state.json history_index.csv README.md)" ]; then
+            echo "No new OTA links."
+            exit 0
+          fi
+          git add history state.json history_index.csv README.md 2>/dev/null || git add -A
+          git commit -m "data(ota): update archived permanent OTA links [skip ci]"
+          git push origin main

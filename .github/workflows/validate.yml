@@ -1,0 +1,26 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python compile & unit tests
+        run: |
+          if ! python3 -c "import cryptography" 2>/dev/null; then
+            python3 -m pip install --quiet cryptography
+          fi
+          python3 -m py_compile scripts/*.py
+          python3 -m unittest discover -s scripts -p "test_*.py" -v
+      - name: YAML syntax check
+        run: |
+          python3 -c "import yaml, glob; [yaml.safe_load(open(f)) for f in glob.glob('.github/workflows/*.yml')]; print('YAML OK')"

@@ -1,0 +1,100 @@
+name: Discover OTAs (Sharded)
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"  # Weekly Monday 06:23 UTC
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: Brand filter
+        required: false
+        default: all
+        type: choice
+        options:
+          - all
+          - realme
+          - oppo
+          - oneplus
+      models:
+        description: Optional comma-separated model codes (e.g. RMX3844,RMX3870,CPH2743,RMX5210)
+        required: false
+        default: ""
+        type: string
+      max_pairs:
+        description: Max pending (model, region) pairs per shard (0 = unlimited)
+        required: false
+        default: "60"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oplus-ota-db-writer
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard_idx: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure cryptography is installed
+        run: |
+          if ! python3 -c "import cryptography" 2>/dev/null; then
+            python3 -m pip install --quiet cryptography
+          fi
+      - name: Scan shard
+        env:
+          SHARD_IDX: ${{ matrix.shard_idx }}
+          BRAND: ${{ inputs.brand || 'all' }}
+          MODELS: ${{ inputs.models || '' }}
+          MAX_PAIRS: ${{ inputs.max_pairs || '60' }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/shards"
+          python3 scripts/watch_otas.py \
+            --root . \
+            --mode discover \
+            --brand "$BRAND" \
+            --models "$MODELS" \
+            --shard "${SHARD_IDX}/4" \
+            --max-pairs "$MAX_PAIRS" \
+            --shard-out "$RUNNER_TEMP/shards/shard_${SHARD_IDX}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discover-shard-${{ matrix.shard_idx }}
+          path: ${{ runner.temp }}/shards/shard_${{ matrix.shard_idx }}.json
+          retention-days: 1
+
+  merge:
+    needs: discover
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: discover-shard-*
+          path: ${{ runner.temp }}/shards
+          merge-multiple: true
+      - name: Merge shard events & regenerate indexes
+        run: |
+          python3 scripts/watch_otas.py \
+            --root . \
+            --mode merge-shards \
+            --shards-dir "$RUNNER_TEMP/shards"
+      - name: Commit discovered history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain history state.json history_index.csv README.md)" ]; then
+            echo "No new discovery updates."
+            exit 0
+          fi
+          git add history state.json history_index.csv README.md
+          git commit -m "data(discover): merge sharded OTA discovery results [skip ci]"
+          git push origin main
