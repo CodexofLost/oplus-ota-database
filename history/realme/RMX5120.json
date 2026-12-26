@@ -1,0 +1,91 @@
+{
+  "brand": "realme",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "8d1f0bfcd04a2920699bcd51c50dbdf4",
+      "os_version": "",
+      "ota_version": "RMX5120_11.C.11_1110_202611011254",
+      "region": "IN",
+      "security_patch": "2026-10-01",
+      "size_bytes": 8783386010,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=2aca8ff0565dcbc6f5b8e4594729418f&p=a50845bd664e8544c66014473f1970d87edf1fae4c1244375022ddb8a095dad65b51f1cfc2c788acb2064b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6af2f9877d8131017f159b64&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e2d42aa5f04e0106c05e2798386808b8",
+      "version_name": "RMX5120_17.0.0.101(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "6d57ff91ed377882340f2ae30e09204b",
+      "os_version": "",
+      "ota_version": "RMX5120_11.A.80_0800_202609161856",
+      "region": "IN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 8713205985,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=6908802f601f3466fae6ac7a882b44b0&p=a50845bd67468545c3601440644d25d528d84bf5431244665722dde5f7c2df86010da5c7c1c985aae3594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab4d45a92ce7c01836a73b8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f8f37b939ba0c97a2299aa77a2ceba34",
+      "version_name": "RMX5120_16.0.5.1106(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "1f1e088d67839f5a8fe9f82ed71e3b5e",
+      "os_version": "",
+      "ota_version": "RMX5120_11.A.75_0750_202607181720",
+      "region": "IN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 8713184830,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=1ceb5c5d8a5b94c1ff3693b40260b13b&p=a50845bd67488545cd60124f654e7dd27ad019ab4344446d042285e5a1938a800c59a7c7c39a85fce35c4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6c6de476d168017f1d707a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=00975d5c10ebc49484f6c948c2f0671a",
+      "version_name": "RMX5120_16.0.5.1102(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "ce901034d37e814a1122a03e55661d85",
+      "os_version": "",
+      "ota_version": "RMX5120_11.A.82_0820_202611151307",
+      "region": "EU",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8537169274,
+      "source": "danielspringer",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=a5b5ec2e4ba5d336cdb6acda74acef8d&p=c25c9713dbb4a25f859e67f2686eef1503f08949f388737a2933d3ab029338d5163dfdf33b8c823963fc181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0d397a7d8131017f15bb28&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8ec3f52fd7968c739f01c86f98248013",
+      "version_name": "RMX5120_16.0.5.1301(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "da2551587468d77efd961fecce7f2d17",
+      "os_version": "",
+      "ota_version": "RMX5120_11.A.79_0790_202609011813",
+      "region": "EU",
+      "security_patch": "2026-09-01",
+      "size_bytes": 8326791682,
+      "source": "danielspringer",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=e89cfdd6de60f2b5b59c9d36bbada257&p=c25c9713dabca25e809e3bf33c3be34503a5dc46f18973702f658af9029735d6136caff265dbdf3e37ff181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab3783392ce7c01836a71df&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9e9f55d3f868e3ea673d6d4ac741c914",
+      "version_name": "RMX5120_16.0.5.1105(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "f175d9be1427e0de6716a7240c17cc16",
+      "os_version": "",
+      "ota_version": "RMX5120_11.A.75_0750_202607181722",
+      "region": "EU",
+      "security_patch": "2026-07-01",
+      "size_bytes": 8326712359,
+      "source": "danielspringer",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=d51bde8fbc4f74bef3bc9cb20356e662&p=c25c9713dab2a25f8b9e3bff3c6dee4c55a1881ba4de73767c36d2ab04973cd5106bfaa331d9de3c66ad181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=10eab6008d5642cf42abd2aa41f847cb&id=6a72ad3c76d168017f1d7421&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f2662b27b95c87b5460e2a6d451ec333",
+      "version_name": "RMX5120_16.0.5.1102(EX01)"
+    }
+  ],
+  "market_name": "realme 16 Pro 5G",
+  "model": "RMX5120"
+}

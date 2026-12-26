@@ -1,0 +1,77 @@
+{
+  "brand": "realme",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:40Z",
+      "matched_mode": "danielspringer",
+      "md5": "a70039408cb601a68780211fe724b5e4",
+      "os_version": "",
+      "ota_version": "RMX5131_11.C.22_1220_202611031142",
+      "region": "IN",
+      "security_patch": "2026-10-01",
+      "size_bytes": 9229857678,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=38e3012aef8e2408a99be36b571d6598&p=a50845bd664e8544c7601113691b71d27c8b4fa814434461027784e5a5c2da870d08a4cf92cad1faed0f4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6af2d82b350d39017fff3c96&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7c22dce5cd2be054f10b72e0314af493",
+      "version_name": "RMX5131_17.0.0.110(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:40Z",
+      "matched_mode": "danielspringer",
+      "md5": "714501e84a6be74d99b30f999f8b4127",
+      "os_version": "",
+      "ota_version": "RMX5131_11.A.83_0830_202610171153",
+      "region": "IN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9332046649,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=8ef62432772b5f159949b244218e5652&p=f088224e016b1389acbcc1041766d163432e43942d34c0ef7b4f9dd4cac183641be26d19ac072be04509452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad422f87d8131017f1573ad&taste=0&supportDLTaste=0&mode=1&tr=manual&s=abf9073a6faa8328c38f4d970cf04518",
+      "version_name": "RMX5131_16.0.5.1209(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:40Z",
+      "matched_mode": "danielspringer",
+      "md5": "f4f1164285de62f6cf8a7f8a6b86f40e",
+      "os_version": "",
+      "ota_version": "RMX5131_11.A.77_0770_202608121334",
+      "region": "IN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9331904105,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=20692fe9e7934e1d8c6180a156593b15&p=f088224e00631389a6bc93051565df61167417977d31c0e07a4c9ed4cdc4873010b76c1dfe5d2bb04303452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a86959776d168017ee7c8a6&taste=0&supportDLTaste=0&mode=1&tr=manual&s=32b97c7ebdc17d9e14459188a7e636c2",
+      "version_name": "RMX5131_16.0.5.1201(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:40Z",
+      "matched_mode": "danielspringer",
+      "md5": "bda8234caffc3385de196310826d8b52",
+      "os_version": "",
+      "ota_version": "RMX5131_11.A.83_0830_202610171151",
+      "region": "EU",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9040816647,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=826b6e208e810c1d653d5a7d25185ae2&p=f088224e016b1389acbcc00310318761477843952d31c0e12d1f9ed1c992d13346e3604ff50227b1460a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad422f87d8131017f1573ae&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a6227eec7160422032db86d9b0875b19",
+      "version_name": "RMX5131_16.0.5.1209(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:40Z",
+      "matched_mode": "danielspringer",
+      "md5": "5a88e42c979fc1b0b5818f6f2e25ad84",
+      "os_version": "",
+      "ota_version": "RMX5131_11.A.77_0770_202608121333",
+      "region": "EU",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9040673771,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=f657918449ba256d5c1148fd216bce56&p=f088224e00631389a6bc925744618734417513972c67c0ed7f1c9d899fc2d13741e76d1ea9547db5400c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a7c3c7076d168017f1d80ee&taste=0&supportDLTaste=0&mode=1&tr=manual&s=29912178e916dcd444d91b7fe59024d3",
+      "version_name": "RMX5131_16.0.5.1201(EX01)"
+    }
+  ],
+  "market_name": "realme 16 Pro+ 5G",
+  "model": "RMX5131"
+}

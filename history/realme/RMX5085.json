@@ -1,0 +1,91 @@
+{
+  "brand": "realme",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:32Z",
+      "matched_mode": "danielspringer",
+      "md5": "83cac931d371b7d897f2cec58ae8ab2b",
+      "os_version": "",
+      "ota_version": "RMX5085_11.H.10_3100_202611051040",
+      "region": "IN",
+      "security_patch": "2026-10-01",
+      "size_bytes": 9079524677,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=2b7e6c5c4fa616e7520b4aae46559bc1&p=a50845bd664e8544c1604312684d77842cd919a84c124461557784eafd9289d75a5ea392c0c988fae10d4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6af582e7350d39017fff4088&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7e01fce20c40841088b03a06b044bf76",
+      "version_name": "RMX5085_17.0.0.110(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:32Z",
+      "matched_mode": "danielspringer",
+      "md5": "d9dd9049d7ec19df5eea01504419f4f5",
+      "os_version": "",
+      "ota_version": "RMX5085_11.F.58_2580_202609101722",
+      "region": "IN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 9352283530,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=60e584db55c38a9cb6244910141634a5&p=f088224e00621389a5bc930d4b32d4694f2811972a30c0e02b1fc687999fd63543e03518fe5d2be1160d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa3cc9b76d168017ee7e99c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c38fa1070e94f657ba6e2289bc663f18",
+      "version_name": "RMX5085_16.0.10.600(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:32Z",
+      "matched_mode": "danielspringer",
+      "md5": "83c35bd70bedd1b188bfc81caa9abdf4",
+      "os_version": "",
+      "ota_version": "RMX5085_11.F.56_2560_202607272308",
+      "region": "IN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 9300544204,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=276f946f6fb61cac73f10fe18bcd7a05&p=f088224e006c138aacbc90561767d068472f13c12767c0e02d4ec7d2c5968b6311ea6248ac0027b21058452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a87c1f876d168017ee7caa7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=82b4dab026358d9c32229474858473dd",
+      "version_name": "RMX5085_16.0.9.402(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:32Z",
+      "matched_mode": "danielspringer",
+      "md5": "f3bebd83dd8b86af0f673d91ad9346f0",
+      "os_version": "",
+      "ota_version": "RMX5085_11.F.58_2580_202609101723",
+      "region": "EU",
+      "security_patch": "2026-09-01",
+      "size_bytes": 8825052434,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=285a15be698c424f70b0ba3046e50992&p=f088224e00621389a5bc9707106585674e7517c07a3ec0e9761e9d829e91843640e4351efb077fe61403452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa3cc9b92ce7c01836a615e&taste=0&supportDLTaste=0&mode=1&tr=manual&s=060a76ef02b98edbbc3871cc9857e59e",
+      "version_name": "RMX5085_16.0.10.600(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:32Z",
+      "matched_mode": "danielspringer",
+      "md5": "49850cc448e8287fcb56f651603a14ad",
+      "os_version": "",
+      "ota_version": "RMX5085_11.F.56_2560_202607272309",
+      "region": "EU",
+      "security_patch": "2026-07-01",
+      "size_bytes": 8772390977,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=2848760b4919aa2009ef01283c01cd63&p=f088224e006c138aacbcc65147678367117b129d7c36c0bd7d189d81c897846317e0661faf572ab51308452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6a87c20176d168017ee7caac&taste=0&supportDLTaste=0&mode=1&tr=manual&s=25ecd64b5249e9dbe8cbc8544d01e9c7",
+      "version_name": "RMX5085_16.0.9.402(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:45:32Z",
+      "matched_mode": "danielspringer",
+      "md5": "5272bba37be221a34b4c6ffeb6dc2155",
+      "os_version": "",
+      "ota_version": "RMX5085_11.F.10_3100_202611051036",
+      "region": "EU",
+      "security_patch": "2026-10-01",
+      "size_bytes": 8672397559,
+      "source": "danielspringer",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=33e6c8be052755eafc111108862548ca&p=f088224e016a1388a1bcc5024a66d266117d42c07b67c0bd7b189e8798c5866015e06c4cfd027db3165e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=10eab6008d5642cf42abd2aa41f847cb&id=6b17b9607d8131017f15cac5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ad0a192ed672a3496b134340356da151",
+      "version_name": "RMX5085_17.0.0.110(EX01)"
+    }
+  ],
+  "market_name": "realme GT 7T",
+  "model": "RMX5085"
+}

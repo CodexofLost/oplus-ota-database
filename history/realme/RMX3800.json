@@ -1,0 +1,49 @@
+{
+  "brand": "realme",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:44:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "a5f73202a9cf4b62e5ae1a5bacf5cac2",
+      "os_version": "",
+      "ota_version": "RMX3800_11.F.34_2340_202609231252",
+      "region": "CN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 9350147743,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=1cb5b90a2ea1f020e431dddf9816b907&p=a6c78fdd375c88883dce89a841cd33609f71f9b01e3754ff81ed00bc957c05c7e3be60d2e67b3427b533d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6accbe9892ce7c01836a8641&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6314bb3fdb75c23a02dcf334d5d1304c",
+      "version_name": "RMX3800_16.0.10.510(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:44:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "267e92c220f60d53e3036ad3063f6c02",
+      "os_version": "",
+      "ota_version": "RMX3800_11.F.32_2320_202607081652",
+      "region": "CN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 9345450937,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=6c7da2b88da208087d2eb6f5397df538&p=a6c78fdd3752888b39cedfab119c33629679a8b21f6e54f486b75abb972002c6beb762d2b47b6473be3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a842f9992ce7c01836a3d32&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9e70fdebdffc7c9f9c00a9f35dc64614",
+      "version_name": "RMX3800_16.0.9.400(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:44:45Z",
+      "matched_mode": "danielspringer",
+      "md5": "70085b3bd7f2621ea4d4d4deb21e1e9a",
+      "os_version": "",
+      "ota_version": "RMX3800_11.F.10_3100_202611260004",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 9276835951,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=37e0b0d9c1d63dfe55595781b5a6bdd0&p=a6c78fdd365488883eced4fa439b636c9776fde44d6254a2d4e803ec967c519aefee638fe07e6420b96ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1fc974350d39017fff728d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=deeb3513d63f834bfd457bf3825075d0",
+      "version_name": "RMX3800_17.0.1.200(CN01)"
+    }
+  ],
+  "market_name": "真我 GT6",
+  "model": "RMX3800"
+}
