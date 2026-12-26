@@ -270,8 +270,9 @@ def run_fast(root: Path, brand: str, models_csv: str, max_workers: int) -> tuple
             continue
         jobs.append((model, region, dev, st))
 
-    print(f"[fast] checking {len(jobs)} active pair(s)...")
+    print(f"[fast] checking {len(jobs)} active pair(s)...", flush=True)
     new_hits: list[str] = []
+    done_cnt = 0
 
     def _check(item: tuple[str, str, dict[str, Any], dict[str, Any]]) -> tuple[str, str, dict[str, Any] | None]:
         model, region, _dev, st = item
@@ -289,6 +290,10 @@ def run_fast(root: Path, brand: str, models_csv: str, max_workers: int) -> tuple
     with ThreadPoolExecutor(max_workers=max(1, max_workers)) as pool:
         for fut in as_completed([pool.submit(_check, j) for j in jobs]):
             model, region, hit = fut.result()
+            done_cnt += 1
+            if done_cnt % 25 == 0 or done_cnt == len(jobs) or hit:
+                status_str = f"NEW -> {hit.get('version_name') or hit.get('ota_version')}" if hit else "unchanged"
+                print(f"  [fast {done_cnt}/{len(jobs)}] {model} ({region}): {status_str}", flush=True)
             pk = _pair_key(model, region)
             st = state[pk]
             st["last_checked_utc"] = _utc_now()
@@ -355,11 +360,11 @@ def run_discover(
     if max_pairs > 0:
         selected = selected[:max_pairs]
 
-    print(f"[discover shard {shard_idx}/{shard_total}] scanning {len(selected)} of {len(candidates)} pending pair(s)...")
+    print(f"[discover shard {shard_idx}/{shard_total}] scanning {len(selected)} of {len(candidates)} pending pair(s)...", flush=True)
     events: list[dict[str, Any]] = []
     new_count = 0
 
-    for d, region in selected:
+    for idx, (d, region) in enumerate(selected, 1):
         model = d["model"].upper()
         pname_override = (d.get("product_names") or {}).get(region, "")
         try:
@@ -373,11 +378,16 @@ def run_discover(
                 timeout_sec=12,
             )
         except Exception as exc:
-            print(f"WARN: {model} ({region}): {exc}", file=sys.stderr)
+            print(f"  [{idx}/{len(selected)}] {model} ({region}) -> ERROR: {exc}", flush=True)
             continue
 
         if hits:
             best = hits[0]
+            print(
+                f"  [{idx}/{len(selected)}] {model} ({region}) -> {len(hits)} hit(s) "
+                f"(latest: {best.get('version_name') or best.get('ota_version')})",
+                flush=True,
+            )
             nv_id, server_key = qo.REGIONS.get(region.upper(), ("NV1B", "IN"))
             ev = {
                 "pair_key": _pair_key(model, region),
@@ -395,6 +405,7 @@ def run_discover(
             }
             new_count += len(hits)
         else:
+            print(f"  [{idx}/{len(selected)}] {model} ({region}) -> empty", flush=True)
             ev = {
                 "pair_key": _pair_key(model, region),
                 "brand": d["brand"],
@@ -467,7 +478,7 @@ def run_backfill_ds(root: Path, brand: str, models_csv: str, max_models: int) ->
     if max_models > 0:
         devices = devices[:max_models]
     added_total = 0
-    for d in devices:
+    for idx, d in enumerate(devices, 1):
         model = d["model"].upper()
         try:
             req = urllib.request.Request(
@@ -478,7 +489,7 @@ def run_backfill_ds(root: Path, brand: str, models_csv: str, max_models: int) ->
                 raw = resp.read().decode("utf-8", errors="replace")
             rels = parse_ds_releases(raw)
         except Exception as exc:
-            print(f"WARN: danielspringer {model}: {exc}", file=sys.stderr)
+            print(f"  [backfill-ds {idx}/{len(devices)}] {model} -> ERROR: {exc}", flush=True)
             continue
         model_added = 0
         for rel in rels:
@@ -492,8 +503,8 @@ def run_backfill_ds(root: Path, brand: str, models_csv: str, max_models: int) ->
                 source="danielspringer",
             ):
                 model_added += 1
-        if model_added:
-            print(f"  [backfill-ds] {model}: +{model_added} build(s)")
+        if model_added or idx % 20 == 0 or idx == len(devices):
+            print(f"  [backfill-ds {idx}/{len(devices)}] {model}: +{model_added} build(s)", flush=True)
         added_total += model_added
         time.sleep(0.2)
     return added_total
