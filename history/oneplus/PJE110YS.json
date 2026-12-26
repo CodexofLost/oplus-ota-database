@@ -1,0 +1,35 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "Android 16",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "manual",
+      "md5": "02e9a7b45fc47a0a8e07e10cb02bdc83",
+      "os_version": "ColorOS 16.0.0",
+      "ota_version": "PJE110YS_11.F.32_2320_202611051748",
+      "region": "CN",
+      "security_patch": "2026-10-01",
+      "size_bytes": 8365428663,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=aa4aa534d5d141c3c281cce5624eb250&p=a6c78fdd3654888a3fced8ad179b37329272acb41e6154f784b85bee9e795097ebbe34dbe1796624b83fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=73b56c9dd92832cdc63f98814e7a30ab&id=6afab4267d8131017f15a331&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a90a5cb2205dc972383ceb5861ec5e96",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 15",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "server_auto",
+      "md5": "da9e657a6c69ea472f25d1e203798514",
+      "os_version": "ColorOS 15.0.2",
+      "ota_version": "PJE110YS_11.C.41_1410_202506102252",
+      "region": "CN",
+      "security_patch": "2025-06-01",
+      "size_bytes": 7455674639,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-63650ff31e2b7aafb3e4b6d5cf9d5429/component-ota/25/06/11/283366c8167347c380e14cb777445139.zip",
+      "version_name": ""
+    }
+  ],
+  "market_name": "OnePlus 12R/Ace 3 (Genshin Impact)",
+  "model": "PJE110YS"
+}

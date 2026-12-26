@@ -1,0 +1,77 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "Android 16",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "server_auto",
+      "md5": "e9ae3999f60911f5570bc204b162e6d0",
+      "os_version": "ColorOS 16.0.0",
+      "ota_version": "PHK110YS_11.H.60_3600_202611041016",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8345528785,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=cc8c094678875f69eb2a0096000f2872&p=a6c78fdd3654888a3dcedda7449b34329478fce8183254a480bb00be942e0392e9e933dae12a362ebd32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=73b56c9dd92832cdc63f98814e7a30ab&id=6afebf38350d39017fff4dea&taste=0&supportDLTaste=0&mode=1&tr=manual&s=654a1f74e964b7b50a2a6355fca0cf6a",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 15",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "client_auto",
+      "md5": "b59be9bc9c0ae37238baaed2f09e76c5",
+      "os_version": "ColorOS 15.0.2",
+      "ota_version": "PHK110YS_11.F.46_2460_202511061313",
+      "region": "CN",
+      "security_patch": "2025-11-01",
+      "size_bytes": 7629856109,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-23700ca8e4478ae0022e1efae93f4eb6/component-ota/25/11/10/99a42267b99b4214b1bb5ee4be6166ea.zip",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 14",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "manual",
+      "md5": "e006190f81490984f71643a228131106",
+      "os_version": "ColorOS 14.1.0",
+      "ota_version": "PHK110YS_11.C.61_1610_202412101450",
+      "region": "CN",
+      "security_patch": "2024-12-05",
+      "size_bytes": 7463546602,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-f16a11bbc4e5fde6bc55a691f82c6665/component-ota/24/12/12/c2a4341f62ce44c9bb62b340e651302f.zip",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 14",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "server_auto",
+      "md5": "380283516c30913420ef22b7335516dd",
+      "os_version": "ColorOS 14.1.0",
+      "ota_version": "PHK110YS_11.C.57_1570_202410181510",
+      "region": "CN",
+      "security_patch": "2024-10-05",
+      "size_bytes": 7441890858,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-50617c127aba87958a5de6eedb54dce5/component-ota/24/10/22/739a2632e0f34cd5b382db1d106041d5.zip",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 14",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "taste",
+      "md5": "0585ff50f7eaa3b53ff59b0ba73ca2e3",
+      "os_version": "ColorOS 14.0.0",
+      "ota_version": "PHK110YS_11.C.38_1380_202401221004",
+      "region": "CN",
+      "security_patch": "2024-01-05",
+      "size_bytes": 7533377444,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-0192bb67277de68dde606ae2d3a8467f/component-ota/24/01/24/a8df6520eaf446158eb1cecf5d30a2e0.zip",
+      "version_name": ""
+    }
+  ],
+  "market_name": "OnePlus 11R/Ace 2 (Genshin Impact)",
+  "model": "PHK110YS"
+}

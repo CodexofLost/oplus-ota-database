@@ -1,0 +1,49 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "manual",
+      "md5": "d1c2ed230a16111e29a806d722ec370e",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2413_11.F.38_2380_202612062325",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8791822864,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=297d02d754d3a9c50f59c1d75e9a4ba7&p=a6c78fdd3657888a3ece8eab4b993463c223aee3196654a185b95ab994205390b9b762d8b1706127ba68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b24e95d7d8131017f15d7db&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ec71870d3d79424bcc12cf6981fbf57b",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 16",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "server_auto",
+      "md5": "aef84a65577444a3a7d2bbae6c068b3a",
+      "os_version": "ColorOS 16.1.0",
+      "ota_version": "OPD2413_11.C.35_1350_202609120016",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 8218645547,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=77c22cf21698e3b8445bb2cfdd3ff1fd&p=a6c78fdd375c888b3dced5f9429c65659725f8b04b3454fed3b75aedc02b5895eee9608ee27a3174ba69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=73b56c9dd92832cdc63f98814e7a30ab&id=6acf21d1350d39017fff0db6&taste=0&supportDLTaste=0&mode=1&tr=manual&s=123c374d145d75c52ed0b196026b5a5e",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 15",
+      "first_seen_utc": "2026-12-26T16:17:15Z",
+      "matched_mode": "manual",
+      "md5": "92b47da43846054c6906e8d5fb78c1a2",
+      "os_version": "ColorOS 15.0.1",
+      "ota_version": "OPD2413_11.A.37_0370_202509231754",
+      "region": "CN",
+      "security_patch": "2025-10-01",
+      "size_bytes": 6044351767,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-53ae2aaacf8a5ec7d077276e397b3c5d/component-ota/25/09/24/3c630f8e0e7748e9bb1097c4a4289ace.zip",
+      "version_name": ""
+    }
+  ],
+  "market_name": "OnePlus Pad 2 Pro",
+  "model": "OPD2413"
+}
