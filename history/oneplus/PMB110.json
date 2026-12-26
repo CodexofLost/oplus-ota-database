@@ -1,0 +1,77 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:41Z",
+      "matched_mode": "danielspringer",
+      "md5": "6cc5d0703156dbd0fb379a3c97a05cef",
+      "os_version": "",
+      "ota_version": "PMB110_11.C.12_1120_202612041856",
+      "region": "CN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 8960702184,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=7be2d0f6845c4f7f9b0897522e2dff17&p=a6c78fdd3657888a3fcedbac45cd3531c422ffe51f3054f6d0ed5abc922b5396ebeb3689e32c3920bf33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b1558907d8131017f15c6b6&taste=1&supportDLTaste=0&mode=1&tr=manual&s=914281076e3ddac3379469e60c092beb",
+      "version_name": "PMB110_17.0.2.300(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:41Z",
+      "matched_mode": "danielspringer",
+      "md5": "b4176aac75c7b2176f6e7636fc9c8df2",
+      "os_version": "",
+      "ota_version": "PMB110_11.C.11_1110_202611051414",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8968335103,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=a91f3c131a683e73cfae954b4574ce51&p=a6c78fdd3654888a3ccedfaf459662359e72fab2193254a681b95bba937c56c7b9ba6a89e3716221bf68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aec82fb7d8131017f15950b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=424c345df0f80b5e40fb6be0a4269cc7",
+      "version_name": "PMB110_17.0.1.200(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:41Z",
+      "matched_mode": "danielspringer",
+      "md5": "4b055f599e373198ed5603fe5a10c95c",
+      "os_version": "",
+      "ota_version": "PMB110_11.C.10_1100_202610061844",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 8868264796,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=11e89ff0185b557a3b1e186e48ba6c73&p=a6c78fdd3655888a31cedcac459b3866c173ace24e6754f2d3ed5aeb932f57c1bcec61d8b37a3423ba68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac6f18a76d168017ee803fa&taste=1&supportDLTaste=0&mode=1&tr=manual&s=25bd8e2ec0afa91eee15d6843a164b1d",
+      "version_name": "PMB110_17.0.0.101(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:41Z",
+      "matched_mode": "danielspringer",
+      "md5": "9c21fddedabec092e03b7ccc4cf29388",
+      "os_version": "",
+      "ota_version": "PMB110_11.A.25_0250_202608071720",
+      "region": "CN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 8580916892,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=67c7c8210e3c3c562fe8845e86c42500&p=a6c78fdd375d888b39cedefc119f3031c626fcb01f6f54f481eb5aee94795293bbeb67d2e62c3575eb3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a79a17b92ce7c01806f60f0&taste=1&supportDLTaste=0&mode=1&tr=manual&s=49e4e201ef08943846615194420e11cd",
+      "version_name": "PMB110_16.0.10.500(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:41Z",
+      "matched_mode": "danielspringer",
+      "md5": "9e1a635274512682b50521833febe02c",
+      "os_version": "",
+      "ota_version": "PMB110_11.A.23_0230_202607021734",
+      "region": "CN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 8546064790,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=c3e8bb8b1996a16ea76a6541ce621836&p=a6c78fdd3752888a3aced4ad11ce3361c622acb2493754f0d3e803b0912c05c4edb634dbb17d6675b832d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a587b399e207b01827c8034&taste=1&supportDLTaste=0&mode=1&tr=manual&s=456c4bbc1f2e46097ca3062cad84a93d",
+      "version_name": "PMB110_16.0.9.400(CN01)"
+    }
+  ],
+  "market_name": "OnePlus Ace 6 Ultra China",
+  "model": "PMB110"
+}

@@ -1,0 +1,49 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:37Z",
+      "matched_mode": "danielspringer",
+      "md5": "931229efec9803f519cd30981566e5cb",
+      "os_version": "",
+      "ota_version": "CPH2619_11.F.85_2850_202610312026",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7521134223,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=0fd0d99e7fa46039c9a9aa061f713380&p=a50845bd664e8544c76013446b4f25d675d81efe174e446d022684e4fc96d4d50c5ea7c497ce89aab15e4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ae92f307d8131017f158ddd&taste=1&supportDLTaste=0&mode=1&tr=manual&s=512402b9af3a455c0648df350d8ee8c9",
+      "version_name": "CPH2619_16.0.5.1301(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:37Z",
+      "matched_mode": "danielspringer",
+      "md5": "2d826a3c381b71d4dc335338280cf2e2",
+      "os_version": "",
+      "ota_version": "CPH2619_11.F.84_2840_202610091710",
+      "region": "IN",
+      "security_patch": "2026-10-01",
+      "size_bytes": 7507970704,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=d324465fcd95e63f38218fb3f4139ad7&p=a50845bd664f8545c4604214394c778579dc4bfc46454464582284eff098d4dd5a0ff5c1c6c6d6fdb20b4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6aca0a8776d168017ee80b8a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=6bdcf668561a3b3fc5d20f9d5374af95",
+      "version_name": "CPH2619_16.0.5.1300(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:37Z",
+      "matched_mode": "danielspringer",
+      "md5": "048602721a31aeff811c2cb7ac138c00",
+      "os_version": "",
+      "ota_version": "CPH2619_11.F.83_2830_202608082002",
+      "region": "IN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 7503764049,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=dfb179f5404164a4937ef936ba00a8bb&p=a50845bd67478545c46043453a1d7183798b1bf945464461557385e5f491ded10e5bfec795cb86fce35a4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6a8585ad76d168017ee7c77c&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a15792831a7a7aff89f32ad1bb455e6b",
+      "version_name": "CPH2619_16.0.5.1200(EX01)"
+    }
+  ],
+  "market_name": "OnePlus Nord CE 4 Lite",
+  "model": "CPH2619"
+}

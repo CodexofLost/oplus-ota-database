@@ -1,0 +1,77 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:46Z",
+      "matched_mode": "danielspringer",
+      "md5": "0a08fd5834434729c9fab6143d585947",
+      "os_version": "",
+      "ota_version": "CPH2707_11.C.26_1260_202611172138",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8447145372,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=c05a66bb2945b36e7664513f7f75cc2b&p=a50845bd664e8545cc604414384e70d37c8c18fe4d1244310275ddbdfcc58fd30d5da092909ed2fce6094b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6afd2b79350d39017fff490c&taste=1&supportDLTaste=0&mode=1&tr=manual&s=745abc4788c9ada2354004a92ec658c2",
+      "version_name": "CPH2707_16.0.5.1302(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:46Z",
+      "matched_mode": "danielspringer",
+      "md5": "5a7aece47ade5074e45b3b1c067883d7",
+      "os_version": "",
+      "ota_version": "CPH2707_11.C.25_1250_202610142244",
+      "region": "IN",
+      "security_patch": "2026-10-01",
+      "size_bytes": 8532408490,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=82dee7af26b0c41153efe3893dd09b53&p=a50845bd664f8545c26013456b1922d7798d1ef5444f4461582085edfd9688d75d5ca0c4959bd4aab70b4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad191c47d8131017f157090&taste=1&supportDLTaste=0&mode=1&tr=manual&s=c00f69df9b09ad96398e047649438b00",
+      "version_name": "CPH2707_16.0.5.1301(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:46Z",
+      "matched_mode": "danielspringer",
+      "md5": "53fc8f372873c69fdf9b40dc14452586",
+      "os_version": "",
+      "ota_version": "CPH2707_11.C.24_1240_202608051258",
+      "region": "IN",
+      "security_patch": "2026-08-01",
+      "size_bytes": 8531993979,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=fbfd4cf64e33d497ab4ca4b238f55af6&p=a50845bd67478544c26044126c4f22d07f8e1cf413424437052284ebfdc58a845c5ef09797cd87f9e45a4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6a73f4d092ce7c01806f5c32&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2114f2fb0a22e44d3949b1f0ecbe69e6",
+      "version_name": "CPH2707_16.0.5.1201(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:46Z",
+      "matched_mode": "danielspringer",
+      "md5": "feb0d9f702a59a262fbd288b1289db4b",
+      "os_version": "",
+      "ota_version": "CPH2707_11.C.23_1230_202606010808",
+      "region": "IN",
+      "security_patch": "2026-06-01",
+      "size_bytes": 8426671363,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=c537a54cd282367f8aa1ab9523e5e661&p=a50845bd67498544c5604314641d75d6788b19ae46174465057785bff09788d10008f695969a82acb1594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6a2fe38a007ddc01813dee50&taste=1&supportDLTaste=0&mode=1&tr=manual&s=ed05e9459b715d38c1f844618163bf1b",
+      "version_name": "CPH2707_16.0.5.1002(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:46Z",
+      "matched_mode": "danielspringer",
+      "md5": "6561a3c4059d4d784580e2e41c9c9aaf",
+      "os_version": "",
+      "ota_version": "CPH2707_11.C.08_2080_202611271650",
+      "region": "IN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 8722897329,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=8e87c7c0e4db9bccef9d42b48d1176c4&p=a50845bd664e8546cc6041456c4777d42cdb4dfd104f44620226deebf397d4dd5c0da39591cf85fab5594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0a7c40350d39017fff5aed&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b41315b9860c7bbb679c13940ac7a92a",
+      "version_name": "CPH2707_17.0.1.200(EX01)"
+    }
+  ],
+  "market_name": "OnePlus Nord 5",
+  "model": "CPH2707"
+}

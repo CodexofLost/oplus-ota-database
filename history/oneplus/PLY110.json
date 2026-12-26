@@ -1,0 +1,91 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "845125087b6a56b9784a8a6b6c891b54",
+      "os_version": "",
+      "ota_version": "PLY110_11.A.45_0450_202609082024",
+      "region": "CN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 7887062587,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=57bb3b2be17f4867a280c9d20c6d8999&p=a6c78fdd375c888b39cedbaa11cb62659771ffb04d3754f083ba5beb9e7e5492bcb931dee12b3176b43fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa1906876d168017ee7e610&taste=1&supportDLTaste=0&mode=1&tr=manual&s=8243a35cae793d191a07ec2b09e013b2",
+      "version_name": "PLY110_16.0.10.600(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "da284303471f4f79303431c50a7f81b1",
+      "os_version": "",
+      "ota_version": "PLY110_11.A.39_0390_202607101221",
+      "region": "CN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 7846340941,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=3bad1720bc0bbf461d45ec989285f3b7&p=a6c78fdd3752888b3acedefd139a62639172acb21f3054a6d3ba5bec972a009aeeee37dab6786123b56ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a557d7c9e207b01827c7dea&taste=1&supportDLTaste=0&mode=1&tr=manual&s=6c2e038e1ed9f0bdcb204d6d0ea6de8c",
+      "version_name": "PLY110_16.0.9.401(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "0d93b028999bae8db9b8137a57e8c440",
+      "os_version": "",
+      "ota_version": "PLY110_11.A.37_0370_202606032110",
+      "region": "CN",
+      "security_patch": "2026-06-01",
+      "size_bytes": 7811247655,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=1d0967c87d31c91fdf61c4319fd76f2d&p=a6c78fdd3753888a3dcedfa9429663669f74fdb41e6154a1d0b900ebc42f589bb9b934dae77f3725e938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a2161fc007ddc01813de212&taste=1&supportDLTaste=0&mode=1&tr=manual&s=039f75cc3e7caa4d6df6cacecd370c0f",
+      "version_name": "PLY110_16.0.8.300(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "453b34114053222f70588165bd080a64",
+      "os_version": "",
+      "ota_version": "PLY110_11.A.36_0360_202605070113",
+      "region": "CN",
+      "security_patch": "2026-05-01",
+      "size_bytes": 7629172226,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=45b082f8ace1609511c8f575b6963f2e&p=a6c78fdd3750888a3eceddad139e62659077afe1493454f7d1ed5abb95215991bce96489e37c3375bb68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b3715b3daa301a5c5764fc3b6e3339cb92e7339ee6490&g=10eab6008d5642cf42abd2aa41f847cb&id=6a0db9e39e207b01827c39e8&taste=1&supportDLTaste=0&mode=1&tr=auto&s=ce9d00f8b5013c421029f2282121f410",
+      "version_name": "PLY110_16.0.7.200(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "",
+      "os_version": "",
+      "ota_version": "PLY110_11.A.22_0220_202601052046",
+      "region": "CN",
+      "security_patch": "2025-12-01",
+      "size_bytes": 0,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=39859e350adaed1c6926adce778f89f8&p=a6c78fdd3754888a3cce8faf47ca67379277a9b54c6154a6d0bf03be9e7956c3bcbb67d2b47d3520be3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=696119159e207b017baaab8c&taste=0&supportDLTaste=0&mode=1&s=281eaec625d5dee2b7df6fb482497c5b",
+      "version_name": "PLY110_16.0.2.412(CN01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:19:39Z",
+      "matched_mode": "danielspringer",
+      "md5": "193a66505fa12bbd7ae2562afcf62fdc",
+      "os_version": "",
+      "ota_version": "PLY110_11.A.11_1110_202611041133",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8162109985,
+      "source": "danielspringer",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=11057c9466c98f9152bd9d211ebba89b&p=a6c78fdd3654888a3dce89fa44cc34619772fbe6186054ff8cba5bb0907c5595bfec62d9b12c6522ee3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aeae7a1350d39017fff32f2&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d4af6eaa7396fdf801e158c1e7acae01",
+      "version_name": "PLY110_17.0.0.101(CN01)"
+    }
+  ],
+  "market_name": "OnePlus Turbo 6V China / OnePlus Turbo 6Vs China",
+  "model": "PLY110"
+}

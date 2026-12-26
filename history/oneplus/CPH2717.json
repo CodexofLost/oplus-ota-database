@@ -1,0 +1,63 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:47Z",
+      "matched_mode": "danielspringer",
+      "md5": "efa239254b7535c548cc486e67b420be",
+      "os_version": "",
+      "ota_version": "CPH2717_11.C.39_1390_202611111919",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8385118472,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=9f5ecf5fc00abce127d29a013097ed34&p=a50845bd664e8545c66010123a4876d27ad148ab45104464507684b9f297ded40e50f492959b82fee20b4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6af52fa9350d39017fff3fbd&taste=1&supportDLTaste=0&mode=1&tr=manual&s=97af384b888a285b8c3e5d6d10b855c2",
+      "version_name": "CPH2717_16.0.5.1301(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:47Z",
+      "matched_mode": "danielspringer",
+      "md5": "62b60d216f7cc0279eb92414e38a5320",
+      "os_version": "",
+      "ota_version": "CPH2717_11.C.38_1380_202609091456",
+      "region": "IN",
+      "security_patch": "2026-09-01",
+      "size_bytes": 8474570713,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=8ad8c84e8aa170f334b81200a0088673&p=a50845bd67468545c4601e146a4f70d178da1dfa4c464460527bddeca2958ad40a59f197c09d89fdec0c4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa1fcde92ce7c01836a5de9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=574edcdc3b0e0274c68856c36deee3bb",
+      "version_name": "CPH2717_16.0.5.1300(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:47Z",
+      "matched_mode": "danielspringer",
+      "md5": "0f5e5385be942ff0c30f667a367d9f88",
+      "os_version": "",
+      "ota_version": "CPH2717_11.C.37_1370_202607011850",
+      "region": "IN",
+      "security_patch": "2026-07-01",
+      "size_bytes": 8381575627,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=137db854986993bdb3bb2e76f8c62df3&p=a50845bd67488544c6601f433f1d26d828db1fff17414462547184e5f59188d00959a593c4c7d2f7e0064b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6a5f101e9e207b01827c8494&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d43cb711b996fb157ffbda4e07f831de",
+      "version_name": "CPH2717_16.0.5.1002(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:47Z",
+      "matched_mode": "danielspringer",
+      "md5": "8362e9af9c2e7a5f85f4fbb11fb9bd7c",
+      "os_version": "",
+      "ota_version": "CPH2717_11.C.05_2050_202611302312",
+      "region": "IN",
+      "security_patch": "2026-12-01",
+      "size_bytes": 8672175753,
+      "source": "danielspringer",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=b595d2a40e67a137b89d944a614fbe76&p=a50845bd664d8544c5601e4e6e4670d72cde1bac4d1544370173dee8f398d5d75a0bf6c6cb9d84f7b7594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6b0e0f097d8131017f15bbf8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=981a325835e61d7673907567424c3d26",
+      "version_name": "CPH2717_17.0.1.200(EX01)"
+    }
+  ],
+  "market_name": "OnePlus Nord CE 5",
+  "model": "CPH2717"
+}

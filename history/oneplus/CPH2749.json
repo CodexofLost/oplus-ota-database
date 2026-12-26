@@ -1,0 +1,21 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:52Z",
+      "matched_mode": "danielspringer",
+      "md5": "",
+      "os_version": "",
+      "ota_version": "CPH2749_11.A.27_0270_202601280008",
+      "region": "NA",
+      "security_patch": "2026-02-01",
+      "size_bytes": 0,
+      "source": "danielspringer",
+      "url": "https://android.googleapis.com/packages/ota-api/package/76cc8d5124006f2491069b5cf581282cea59fb77.zip",
+      "version_name": "CPH2749_16.0.3.503(EX01)"
+    }
+  ],
+  "market_name": "OnePlus 15 North America",
+  "model": "CPH2749"
+}

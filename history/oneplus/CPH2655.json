@@ -1,0 +1,35 @@
+{
+  "brand": "oneplus",
+  "builds": [
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:42Z",
+      "matched_mode": "danielspringer",
+      "md5": "",
+      "os_version": "",
+      "ota_version": "CPH2655_11.C.65_1651_202507071509",
+      "region": "NA",
+      "security_patch": "2025-07-01",
+      "size_bytes": 0,
+      "source": "danielspringer",
+      "url": "https://android.googleapis.com/packages/ota-api/package/cc05bc54d53631f2c946a9c6e02a3c6b6cb24c6b.zip",
+      "version_name": "CPH2655_15.0.0.832(EX01)"
+    },
+    {
+      "android_version": "",
+      "first_seen_utc": "2026-12-26T14:18:42Z",
+      "matched_mode": "danielspringer",
+      "md5": "",
+      "os_version": "",
+      "ota_version": "CPH2655_11.C.65_1650_202507071509",
+      "region": "NA",
+      "security_patch": "2025-04-01",
+      "size_bytes": 0,
+      "source": "danielspringer",
+      "url": "https://android.googleapis.com/packages/ota-api/package/791a2a5f55308aa4b577f05ec6ca2583151581b2.zip",
+      "version_name": "CPH2655_15.0.0.405(EX01)"
+    }
+  ],
+  "market_name": "OnePlus 13 North America",
+  "model": "CPH2655"
+}
