@@ -23,7 +23,7 @@ on:
       max_pairs:
         description: Max pending (model, region) pairs per shard (0 = unlimited)
         required: false
-        default: "60"
+        default: "30"
         type: string
 
 permissions:
@@ -53,7 +53,7 @@ jobs:
           SHARD_IDX: ${{ matrix.shard_idx }}
           BRAND: ${{ inputs.brand || 'all' }}
           MODELS: ${{ inputs.models || '' }}
-          MAX_PAIRS: ${{ inputs.max_pairs || '60' }}
+          MAX_PAIRS: ${{ inputs.max_pairs || '30' }}
         run: |
           mkdir -p "$RUNNER_TEMP/shards"
           python3 scripts/watch_otas.py \

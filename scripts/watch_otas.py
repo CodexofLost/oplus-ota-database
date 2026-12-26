@@ -40,7 +40,7 @@ DS_API = "https://roms.danielspringer.at/api/ota.php?model={model}"
 EOL_DAYS = 365
 RECHECK_EMPTY_DAYS = 30
 MAX_FAST_WORKERS = 6
-MAX_DISCOVER_WORKERS = 3
+MAX_DISCOVER_WORKERS = 6
 
 
 def _utc_now() -> str:
