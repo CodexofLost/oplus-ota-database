@@ -3,6 +3,8 @@ name: Watch OTAs
 on:
   schedule:
     - cron: "43 4 * * *"  # Daily 04:43 UTC
+  repository_dispatch:
+    types: [record-ota]
   workflow_dispatch:
     inputs:
       mode:
@@ -54,17 +56,25 @@ jobs:
           fi
       - name: Run watch_otas.py
         env:
+          EVENT_NAME: ${{ github.event_name }}
+          RECORD_PAYLOAD: ${{ toJson(github.event.client_payload) }}
           MODE: ${{ inputs.mode || 'fast' }}
           BRAND: ${{ inputs.brand || 'all' }}
           MODELS: ${{ inputs.models || '' }}
           MAX_MODELS: ${{ inputs.max_models || '0' }}
         run: |
-          python3 scripts/watch_otas.py \
-            --root . \
-            --mode "$MODE" \
-            --brand "$BRAND" \
-            --models "$MODELS" \
-            --max-models "$MAX_MODELS"
+          if [ "$EVENT_NAME" = "repository_dispatch" ]; then
+            REC_FILE="$RUNNER_TEMP/record_ota.json"
+            printf '%s' "$RECORD_PAYLOAD" > "$REC_FILE"
+            python3 scripts/watch_otas.py --root . --mode record --record-json "$REC_FILE"
+          else
+            python3 scripts/watch_otas.py \
+              --root . \
+              --mode "$MODE" \
+              --brand "$BRAND" \
+              --models "$MODELS" \
+              --max-models "$MAX_MODELS"
+          fi
       - name: Commit updated history
         run: |
           git config user.name "github-actions[bot]"
