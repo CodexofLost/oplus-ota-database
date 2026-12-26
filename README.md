@@ -6,7 +6,10 @@ Public, metadata-only catalog and permanent official OTA link database for **OPP
 
 ## Live Stats
 <!-- STATS:START -->
-- **Updated (UTC):** `pending initial sync`
+- **Updated (UTC):** `2026-12-26T14:08:29Z`
+- **Tracked Phone Models (~2021–2026):** `641` ({'oneplus': 118, 'oppo': 273, 'realme': 250})
+- **Models with Archived Links:** `4`
+- **Total Archived OTA Links:** `82` ({'oneplus': 53, 'oppo': 11, 'realme': 18})
 <!-- STATS:END -->
 
 ## Upstream Device Sources (fetched directly, no forks)
