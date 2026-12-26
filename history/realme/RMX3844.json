@@ -1,0 +1,49 @@
+{
+  "brand": "realme",
+  "builds": [
+    {
+      "android_version": "Android 16",
+      "first_seen_utc": "2026-12-26T14:13:03Z",
+      "matched_mode": "client_auto",
+      "md5": "de141ac725335d57f5fe6988da50bd9c",
+      "os_version": "ColorOS 16.0.0",
+      "ota_version": "RMX3844_11.F.48_2480_202611110039",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8471166202,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=98ddfc4052f4e76888e150d1ec21e714&p=a50845bd664e8545c560464e684973d0788a1aff1113446c0472dee4a5c3ded25b08f194c49dd5feed0f4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1281c7350d39017fff6518&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cb350f38f30a09d65ab93a386b5ce9f7",
+      "version_name": "RMX3844_16.0.5.1301(EX01)"
+    },
+    {
+      "android_version": "Android 15",
+      "first_seen_utc": "2026-12-26T14:13:03Z",
+      "matched_mode": "manual",
+      "md5": "d3fab92cce1560e94c69f3c193bb901a",
+      "os_version": "ColorOS 15.0.0",
+      "ota_version": "RMX3844_11.C.16_1160_202508221414",
+      "region": "IN",
+      "security_patch": "2025-09-01",
+      "size_bytes": 7507241581,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-d2bef21310eb1b9ff4402184d558d683/component-ota/25/09/01/19e6fad4582a4bcd9f978ba0bafdf435.zip",
+      "version_name": "RMX3844_15.0.0.1200(EX01)"
+    },
+    {
+      "android_version": "Android 14",
+      "first_seen_utc": "2026-12-26T14:13:03Z",
+      "matched_mode": "manual",
+      "md5": "dce9f57358a83efaf902324c020c0d01",
+      "os_version": "ColorOS 14.0.0",
+      "ota_version": "RMX3844_11.A.28_0280_202410101828",
+      "region": "IN",
+      "security_patch": "2024-10-05",
+      "size_bytes": 6974908719,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-9f8f11805cbc3929a3e6802c8ea7cd6f/component-ota/24/10/12/15e5d76d501a4fc78f22673b47998d7b.zip",
+      "version_name": "RMX3844_14.0.0.901(EX01)"
+    }
+  ],
+  "market_name": "realme P1 Pro 5G",
+  "model": "RMX3844"
+}
