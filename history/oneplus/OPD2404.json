@@ -2,6 +2,20 @@
   "brand": "oneplus",
   "builds": [
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:24Z",
+      "matched_mode": "server_auto",
+      "md5": "168a20aea0a1ad09d5248e59241396f4",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2404_11.H.10_3100_202611231838",
+      "region": "CN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7883345973,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-cn.allawntech.com/downloadCheck?c=f2b0781bff48e4782f18f530bbc87dc4&p=a6c78fdd365488883aceddaa469967629670fab2196754ffd7bc03b8942d5596ebbb33d3e12a622ebe6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b2249ab7d8131017f15d4bd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7d913c0971eea7e78325f4ea6e095090",
+      "version_name": ""
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T16:17:15Z",
       "matched_mode": "server_auto",

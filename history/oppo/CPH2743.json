@@ -2,6 +2,20 @@
   "brand": "oppo",
   "builds": [
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:23Z",
+      "matched_mode": "manual",
+      "md5": "6178530ecc2b271898d55e67df4bf644",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "VN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7682118031,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=ecb6afbf4c9b06bba4bdecb238b2ea8f&p=c25c9713dbb4a25e849e35ff3d6cef1102a1884af18d737a2d3589f6059c68d2163bf1f8318f826b64ae181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b11216a7d8131017f15c124&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3712320f2b89a2d4e72ceaedb7489dc9",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -58,6 +72,20 @@
       "version_name": "CPH2743_15.0.2.610(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:23Z",
+      "matched_mode": "manual",
+      "md5": "9186817cc3f803e0635f491971d8e433",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052334",
+      "region": "TR",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7431792530,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=c80d266fe6f0fb03606b0f9d451f3ad2&p=f088224e016a1388a2bc92001567d362447f43c52831c0e17f499dd1cec2d03f14b7624af5067ab5420f452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b11216c7d8131017f15c125&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3245d1cb2e8031413b07719e63e744cc",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -84,6 +112,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-ea03784d08e2fe77056e62376edd6e34/component-ota/25/10/08/45629790a45740f0811727c6ab430290.zip",
       "version_name": "CPH2743_15.0.2.610(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "42728cccf79f2deb60d7e1311d30fc64",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "TH",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7682119335,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=dc51818bf210deebe327a86f8aa847ef&p=c25c9713dbb4a25e849e37f76f6ce34252f08e4ff7d8737a2b65d3fa04903fd3106affa2348bd66b63aa181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b192de07d8131017f15cd20&taste=0&supportDLTaste=0&mode=1&tr=manual&s=902365a812298697b920299509b14d04",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
     },
     {
       "android_version": "Android 16",
@@ -114,6 +156,20 @@
       "version_name": "CPH2743_15.0.2.610(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "ae692aa0e0e9db34dd502e7211b3bdb8",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052335",
+      "region": "SG",
+      "security_patch": "2026-11-01",
+      "size_bytes": 8062756244,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=c098980920b07c28ac8fbeb0c99e57b1&p=c25c9713dbb4a25e849e3bfe6b6bb84400f68b47f68c73262e37d3fc509168d0466dfca535d9813a37ff181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b192de9350d39017fff6db6&taste=0&supportDLTaste=0&mode=1&tr=manual&s=562a38ab5bef6962433c2e815dbe0231",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -140,6 +196,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-12b16c7e50f6e7bcf384a7238d9b59a9/component-ota/25/10/08/18ccf892465743d2be41da7e288c389d.zip",
       "version_name": "CPH2743_15.0.2.610(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "0ebb4b154cadb4c83ddbbc317fd56f9a",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "SA",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7682118235,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=e0d2a84bbdfd98239e73f6f043647533&p=c25c9713dbb4a25e849e33fe6c60ee1656a28f1aa58f7374273589f653913cd14637aaf5338cd03b35f8181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b192dde350d39017fff6db3&taste=0&supportDLTaste=0&mode=1&tr=manual&s=69a9ac56da5d49bb4fc9582185a213ac",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
     },
     {
       "android_version": "Android 16",
@@ -170,6 +240,20 @@
       "version_name": "CPH2743_15.0.2.610(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "93f460b44775659880f216c6179ad976",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "RU",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7680474609,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=ad12b6a19f21833712d0788990636560&p=c25c9713dbb4a25e849e31f4396cb94d05aa8e4aa0de73247e308aaf07943bd21d68fbf53a8f813f30ab181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1121717d8131017f15c126&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c08da02cc9bf34e447d58442f0dfe625",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -196,6 +280,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-210af51d03795c5cde5edc9c894ecc29/component-ota/25/10/09/d502d281cbd143188abf8747cd0bf27f.zip",
       "version_name": "CPH2743_15.0.2.610(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "9ba1ec2af537fb5206a9f20ab19dc7e2",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "MY",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7885012163,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=c120639ae079bcf6e204d86e77f6759a&p=c25c9713dbb4a25e849e65fe333ce94307a2d81cf389737b293589fc53916f814738aaf26581826e60ac181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b0e879f350d39017fff5df7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4f653948b1474d817e32b7049c767d97",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
     },
     {
       "android_version": "Android 16",
@@ -226,6 +324,20 @@
       "version_name": "CPH2743_15.0.2.610(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "b616297794201ffec51189f249459070",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "MEA",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7684396045,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=7b22a2ef0aa66233cc856b4b5938a9c2&p=c25c9713dbb4a25e849e36f4323dee4707a18148f78873262d6389fe57c739dc1168a8a3628cd66e6baa181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b192de2350d39017fff6db4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=16af71c1c27feda34a3349958fffa68f",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -252,6 +364,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-3d63636003df1954aeb298897019c731/component-ota/25/10/09/96beede4e3184e3993864d7cbbeb5aeb.zip",
       "version_name": "CPH2743_15.0.2.610(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "a4ade14c7d5453111da3bac4a6a5ce76",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "LK",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7682117503,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=0ddeb689d42f10817e28c514b4ae5a93&p=c25c9713dbb4a25e849e31f66b68ee4305f78119f38a73742d618af850916e841636adf860ded46862ab181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1121747d8131017f15c129&taste=0&supportDLTaste=0&mode=1&tr=manual&s=bf894f4d10fc178ef729388b363cc1ff",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
     },
     {
       "android_version": "Android 16",
@@ -310,6 +436,20 @@
       "version_name": "CPH2743_15.0.2.622(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:22Z",
+      "matched_mode": "manual",
+      "md5": "3829ee9aa643bbc5ed5d4deed0fd47c7",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052333",
+      "region": "ID",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7782572987,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=bf3b2f6131d01d634f0a6c17f3259bed&p=c25c9713dbb4a25e849e67f73368e94352f08f46f2dc737b2f3389aa03973cd21c68fff761d9836e61fe181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b0e879d350d39017fff5df6&taste=0&supportDLTaste=0&mode=1&tr=manual&s=533de102493403605b557c3181235b00",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -364,6 +504,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-6635d6ea99c8e0a5a5c8b8b310b96f99/component-ota/25/10/08/62615b997a644f93beeaf67a5927f5ef.zip",
       "version_name": "CPH2743_15.0.2.610(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:23Z",
+      "matched_mode": "manual",
+      "md5": "07ce2354cb032c8bcd7055d4c07b3e62",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052335",
+      "region": "BR",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7571152539,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=3554c2291d51d764de9020da16ee532f&p=f088224e016a1388a2bc92541064de32132945c72e62c0bc7c12c7d29bc2823613e2614da8502ab64602452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b2ced1f350d39017fff7f18&taste=0&supportDLTaste=0&mode=1&tr=manual&s=451df26d9610f7e1fc9bb0a3e62265ab",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
     },
     {
       "android_version": "Android 16",

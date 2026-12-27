@@ -44,6 +44,20 @@
       "version_name": "OPD2415_15.0.1.801(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:24Z",
+      "matched_mode": "server_auto",
+      "md5": "66e5d6c21f45c5db17b8bb81d4e6c799",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2415_11.F.33_2330_202611050110",
+      "region": "GLO",
+      "security_patch": "2026-10-01",
+      "size_bytes": 6569733580,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=45f71d17eeb6bd3252b02fd87e3347c2&p=f088224e016a1388a1bc90024635d1654e2818c27d36c0bb7d1f9dd3ce9683321bea371dfb532db14759452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b094c9c7d8131017f15b94c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=d136f249830d45b26e66b8f29ee8f4de",
+      "version_name": "OPD2415_17.0.0.103(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T16:17:15Z",
       "matched_mode": "server_auto",

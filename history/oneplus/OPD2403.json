@@ -2,6 +2,20 @@
   "brand": "oneplus",
   "builds": [
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:24Z",
+      "matched_mode": "server_auto",
+      "md5": "127695bcd96d7a30783a4f3dfac4ef98",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2403_11.H.10_3100_202611231801",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7433997094,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=d4c10f0621a7202136dd77957bc67c3b&p=a50845bd664e8546c76016476c48258329df11f941144460597bddb9f4c48e84015ca295929cd1aae75c4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1bb0747d8131017f15cf6b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f72700f69f1644f32d4d5c97fe7160fd",
+      "version_name": "OPD2403_17.0.0.101(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T16:17:15Z",
       "matched_mode": "server_auto",
@@ -44,6 +58,20 @@
       "version_name": "OPD2403_14.1.0.602(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:24Z",
+      "matched_mode": "client_auto",
+      "md5": "31388efcbd4bad150a64a2e9eb07ceb5",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2403_11.H.10_3100_202611231802",
+      "region": "GLO",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7352130425,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=a858587cd87f1e27d502025baa45bea4&p=f088224e016a138aa7bcc7514362d266462d42c2263ec0ea7b189d86cac3d2631be3354cff072ee71058452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1fb9be7d8131017f15d1da&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e3f37eb8eebe4f2632ea6fe48185bd2e",
+      "version_name": "OPD2403_17.0.0.101(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T16:17:15Z",
       "matched_mode": "client_auto",
@@ -84,6 +112,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-76f326f439df352cc25697d5def0100f/component-ota/24/10/29/ecf5b372f09e4245b11602d53e39ea87.zip",
       "version_name": "OPD2403_14.1.0.602(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T11:25:23Z",
+      "matched_mode": "taste",
+      "md5": "96e8ee88ae3befac4251996d8cf7fa67",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2403_11.H.10_3100_202611231802",
+      "region": "EU",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7352948820,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=b4714b70d04bd7c93c9afa0ee1e19adc&p=c25c9713dbb4a25c819e36f2386de81251f28f4cf1df737b7e638aa802906a83143aaaa134d9d73c67a9181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1fb9c0350d39017fff7253&taste=1&supportDLTaste=1&mode=1&tr=manual&s=31d2a552f92a0911eda98ecf57f849a2",
+      "version_name": "OPD2403_17.0.0.101(EX01)"
     },
     {
       "android_version": "Android 16",
