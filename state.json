@@ -1,4 +1,182 @@
 {
+  "CPH2697:BR": {
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "status": "checked_empty"
+  },
+  "CPH2697:CN": {
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "status": "checked_empty"
+  },
+  "CPH2697:EU": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.63_2630_202604230327",
+    "matched_mode": "manual",
+    "nv_id": "NV44",
+    "product_name": "CPH2697EEA",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:GLO": {
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "status": "checked_empty"
+  },
+  "CPH2697:ID": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.A.20_0200_202412272132",
+    "matched_mode": "manual",
+    "nv_id": "NV33",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:IN": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "manual",
+    "nv_id": "NV1B",
+    "product_name": "CPH2697IN",
+    "server_key": "IN",
+    "status": "active"
+  },
+  "CPH2697:KZ": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "manual",
+    "nv_id": "NV5A",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:LATAM": {
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "status": "checked_empty"
+  },
+  "CPH2697:LK": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "server_auto",
+    "nv_id": "NV60",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:MEA": {
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "status": "checked_empty"
+  },
+  "CPH2697:MY": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "server_auto",
+    "nv_id": "NV38",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:OCA": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "manual",
+    "nv_id": "NVA5",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:PH": {
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "status": "checked_empty"
+  },
+  "CPH2697:RU": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "taste",
+    "nv_id": "NV37",
+    "product_name": "CPH2697RU",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:SA": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "server_auto",
+    "nv_id": "NV83",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:SG": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "client_auto",
+    "nv_id": "NV2C",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:TH": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "manual",
+    "nv_id": "NV39",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:TR": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131849",
+    "matched_mode": "manual",
+    "nv_id": "NV51",
+    "product_name": "CPH2697TR",
+    "server_key": "GL",
+    "status": "active"
+  },
+  "CPH2697:TW": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "taste",
+    "nv_id": "NV1A",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2697:VN": {
+    "eol": false,
+    "last_checked_utc": "2026-12-27T11:40:26Z",
+    "last_hit_utc": "2026-12-27T11:40:26Z",
+    "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
+    "matched_mode": "manual",
+    "nv_id": "NV3C",
+    "product_name": "CPH2697",
+    "server_key": "EU",
+    "status": "active"
+  },
   "CPH2743:BR": {
     "eol": false,
     "last_checked_utc": "2026-12-27T11:25:23Z",

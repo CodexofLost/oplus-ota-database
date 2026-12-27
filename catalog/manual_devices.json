@@ -155,6 +155,43 @@
       "notes": "From OTA-Pulse (Genshin Impact edition)"
     },
     {
+      "brand": "oppo",
+      "model": "CPH2697",
+      "market_name": "Oppo Reno13 Pro",
+      "scope": "both",
+      "regions": [
+        "CN",
+        "IN",
+        "EU",
+        "GLO",
+        "SG",
+        "ID",
+        "MY",
+        "TH",
+        "VN",
+        "PH",
+        "TW",
+        "LK",
+        "MEA",
+        "SA",
+        "TR",
+        "RU",
+        "LATAM",
+        "BR",
+        "KZ",
+        "OCA"
+      ],
+      "product_names": {},
+      "default_letters": [
+        "F",
+        "C",
+        "A",
+        "H",
+        "J"
+      ],
+      "added_utc": "2026-12-27T11:39:01Z"
+    },
+    {
       "brand": "realme",
       "model": "RMX2202",
       "market_name": "realme GT 5G",
