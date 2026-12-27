@@ -198,6 +198,20 @@
       "version_name": "CPH2825_16.0.10.600(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T12:53:52Z",
+      "matched_mode": "manual",
+      "md5": "308dec3f320114639fac66f5a89394bc",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2825_11.C.45_1450_202611031838",
+      "region": "MY",
+      "security_patch": "2026-11-01",
+      "size_bytes": 9629186447,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=f8f73ddc71fe5bc07bbde2a7d1a71921&p=c25c9713dbb4a25e819e61a6693cb91006a7811ea08873717b3689af069538dd1238fdf667d9d03b6bae181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b0d59637d8131017f15bba7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e9b7eb9e39882c8eb1b2195297ff27ac",
+      "version_name": "CPH2825_17.0.0.102(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-27T12:38:06Z",
       "matched_mode": "manual",
@@ -294,6 +308,20 @@
       "source": "update-v3:discover",
       "url": "https://component-ota-in.allawnos.com/downloadCheck?c=e06108c9e01a4608fed6192820229912&p=a50845bd67468546c660154e6a487cd728df4ff846444434532684ecf7c1dbdd0b5fa4cf909985f9e1094b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=73b56c9dd92832cdc63f98814e7a30ab&id=6ad60c0e7d8131017f1575a5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8a1cbd072b73348b3bdf91ee032bf439",
       "version_name": "CPH2825_16.0.10.600(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-27T12:53:51Z",
+      "matched_mode": "server_auto",
+      "md5": "ae5bd65c7913e754bd2c5a12e5f537f4",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2825_11.C.45_1450_202611031838",
+      "region": "ID",
+      "security_patch": "2026-11-01",
+      "size_bytes": 9526747011,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=406d15ced37a43174fea43206be3ac45&p=c25c9713dbb4a25e819e66a46f3ebf4254ab8e1ef18973212861d3fb53c13fd2466aa8a23a8b856935fc181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b0d595d350d39017fff5c61&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a00e2a7e23b0ac1a7d3c6b06764ff69b",
+      "version_name": "CPH2825_17.0.0.102(EX01)"
     },
     {
       "android_version": "Android 16",
