@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-27T11:39:01Z",
+  "updated_utc": "2026-12-27T12:35:38Z",
   "total_devices": 649,
   "counts_by_brand": {
     "oneplus": 125,
@@ -8,9 +8,9 @@
     "realme": 251
   },
   "counts_by_scope": {
-    "both": 9,
+    "both": 10,
     "cn": 219,
-    "global": 421
+    "global": 420
   },
   "source_stats": {
     "ota-pulse:realme": 110,
@@ -22,7 +22,7 @@
     "mobilemodels:realme:global": 200,
     "mobilemodels:realme:cn": 83,
     "certified": 702,
-    "manual": 9
+    "manual": 10
   },
   "devices": [
     {
@@ -7742,8 +7742,9 @@
       "brand": "oppo",
       "model": "CPH2825",
       "market_name": "OPPO Reno15 5G",
-      "scope": "global",
+      "scope": "both",
       "regions": [
+        "CN",
         "IN",
         "EU",
         "GLO",
@@ -7774,6 +7775,7 @@
       ],
       "sources": [
         "certified",
+        "manual",
         "mobilemodels"
       ]
     },
