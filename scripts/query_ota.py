@@ -630,6 +630,72 @@ def _run_matrix(
     return sorted(dedup.values(), key=rank_candidate, reverse=True)
 
 
+def _follow_upgrade_chain(
+    hits: list[dict[str, Any]],
+    *,
+    server_key: str,
+    nvid: str,
+    rui_version: int,
+    gray: int,
+    timeout_sec: int,
+    max_hops: int = 5,
+) -> list[dict[str, Any]]:
+    """Follow cross-major OTA hops using real returned ``ota_version`` values.
+
+    Some models (e.g. ``CPH2825``) reject fake ``11.C.01`` sentinels with
+    ``2004``, yet return ``17.0.0.102`` (``11.C.45``) when queried with the
+    real ``11.A.30`` build returned by the initial scan.
+    """
+    dedup: dict[str, dict[str, Any]] = {}
+    seen_queries: set[str] = set()
+    queue: list[dict[str, Any]] = []
+    for h in hits:
+        key = h.get("ota_version") or h.get("manual_url", "")
+        if key and key not in dedup:
+            dedup[key] = h
+            queue.append(h)
+
+    hops = 0
+    while queue and hops < max_hops:
+        next_queue: list[dict[str, Any]] = []
+        for cur in queue:
+            cur_ota = str(cur.get("ota_version") or "").strip()
+            pname = str(cur.get("matched_product_name") or "").strip()
+            if not cur_ota or not pname or cur_ota in seen_queries:
+                continue
+            seen_queries.add(cur_ota)
+            mode = str(cur.get("matched_mode") or "manual")
+            try_modes = [mode]
+            for alt in ("manual", "server_auto"):
+                if alt not in try_modes:
+                    try_modes.append(alt)
+            hop_rui = max(rui_version, 7) if "17" in str(cur.get("android_version") or "") else rui_version
+            found: dict[str, Any] | None = None
+            for m in try_modes:
+                found = query_single(
+                    model_field=pname,
+                    ota_version=cur_ota,
+                    server_key=server_key,
+                    nvid=nvid,
+                    req_mode=m,
+                    rui_version=hop_rui,
+                    gray=gray,
+                    timeout_sec=timeout_sec,
+                )
+                if found:
+                    break
+            if not found:
+                continue
+            fkey = found.get("ota_version") or found.get("manual_url", "")
+            if fkey and fkey not in dedup:
+                dedup[fkey] = found
+                next_queue.append(found)
+        queue = next_queue
+        hops += 1
+
+    return sorted(dedup.values(), key=rank_candidate, reverse=True)
+
+
 def scan_ota(
     *,
     model: str,
@@ -648,7 +714,8 @@ def scan_ota(
 
     If ``product_name`` is omitted and the inferred regional name (e.g.
     ``RMX3842IN``) returns no hits, falls back automatically to the bare base
-    model code (``RMX3842``).
+    model code (``RMX3842``). Follows real returned ``ota_version`` hops to
+    catch cross-major upgrades when fake sentinels return ``2004``.
     """
     region_key = region.strip().upper()
     if region_key not in REGIONS and not (nv_id and server_override):
@@ -687,6 +754,15 @@ def scan_ota(
             rui_version=rui_version,
             gray=gray,
             max_workers=max_workers,
+            timeout_sec=timeout_sec,
+        )
+    if hits:
+        hits = _follow_upgrade_chain(
+            hits,
+            server_key=effective_server,
+            nvid=effective_nv,
+            rui_version=rui_version,
+            gray=gray,
             timeout_sec=timeout_sec,
         )
     return hits

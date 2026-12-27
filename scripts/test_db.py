@@ -13,8 +13,10 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 import add_device as ad  # noqa: E402
+import query_ota as qo  # noqa: E402
 import sync_catalog as sc  # noqa: E402
 import watch_otas as wo  # noqa: E402
+from unittest import mock  # noqa: E402
 
 
 class TestSyncCatalog(unittest.TestCase):
@@ -273,6 +275,40 @@ class TestWatchOtas(unittest.TestCase):
         self.assertEqual(len(out), 1)
         self.assertEqual(out[0]["region"], "IN")
         self.assertEqual(out[0]["manual_url"], "https://component-ota-in.allawnos.com/downloadCheck?id=x")
+
+
+    def test_follow_upgrade_chain_and_cycle_guard(self) -> None:
+        a16 = {
+            "ota_version": "CPH2825_11.A.30_0300_202609211822",
+            "version_name": "CPH2825_16.0.10.600(EX01)",
+            "android_version": "Android 16",
+            "matched_product_name": "CPH2825IN",
+            "matched_mode": "manual",
+            "manual_url": "https://example.com/a16",
+        }
+        a17 = {
+            "ota_version": "CPH2825_11.C.45_1450_202611031838",
+            "version_name": "CPH2825_17.0.0.102(EX01)",
+            "android_version": "Android 17",
+            "matched_product_name": "CPH2825IN",
+            "matched_mode": "manual",
+            "manual_url": "https://example.com/a17",
+        }
+        calls = []
+
+        def fake_query_single(**kw):
+            calls.append((kw["ota_version"], kw["req_mode"], kw["rui_version"]))
+            if kw["ota_version"] == a16["ota_version"]:
+                return dict(a17)
+            if kw["ota_version"] == a17["ota_version"]:
+                # Cycle attempt must stop cleanly
+                return dict(a16)
+            return None
+
+        with mock.patch.object(qo, "query_single", side_effect=fake_query_single):
+            out = qo._follow_upgrade_chain([a16], server_key="IN", nvid="NV1B", rui_version=6, gray=0, timeout_sec=5)
+        self.assertEqual([h["ota_version"] for h in out], [a17["ota_version"], a16["ota_version"]])
+        self.assertEqual(len(calls), 2)
 
 
 if __name__ == "__main__":

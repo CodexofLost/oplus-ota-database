@@ -364,46 +364,68 @@ def run_fast(root: Path, brand: str, models_csv: str, max_workers: int) -> tuple
     new_hits: list[str] = []
     done_cnt = 0
 
-    def _check(item: tuple[str, str, dict[str, Any], dict[str, Any]]) -> tuple[str, str, dict[str, Any] | None]:
+    def _check(item: tuple[str, str, dict[str, Any], dict[str, Any]]) -> tuple[str, str, list[dict[str, Any]]]:
         model, region, _dev, st = item
-        hit = qo.query_single(
-            model_field=st["product_name"],
-            ota_version=st["last_ota_version"],
-            server_key=st["server_key"],
-            nvid=st["nv_id"],
-            req_mode=st.get("matched_mode", "manual"),
-            rui_version=6,
-            timeout_sec=12,
-        )
-        return model, region, hit
+        chain: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        cur_ota = str(st["last_ota_version"])
+        rui = 6
+        for _hop in range(5):
+            if not cur_ota or cur_ota in seen:
+                break
+            seen.add(cur_ota)
+            hit = qo.query_single(
+                model_field=st["product_name"],
+                ota_version=cur_ota,
+                server_key=st["server_key"],
+                nvid=st["nv_id"],
+                req_mode=st.get("matched_mode", "manual"),
+                rui_version=rui,
+                timeout_sec=12,
+            )
+            if not hit:
+                break
+            chain.append(hit)
+            nxt = str(hit.get("ota_version") or "").strip()
+            if not nxt or nxt in seen:
+                break
+            cur_ota = nxt
+            if "17" in str(hit.get("android_version") or ""):
+                rui = 7
+        return model, region, chain
 
     with ThreadPoolExecutor(max_workers=max(1, max_workers)) as pool:
         for fut in as_completed([pool.submit(_check, j) for j in jobs]):
-            model, region, hit = fut.result()
+            model, region, hits = fut.result()
             done_cnt += 1
-            if done_cnt % 25 == 0 or done_cnt == len(jobs) or hit:
-                status_str = f"NEW -> {hit.get('version_name') or hit.get('ota_version')}" if hit else "unchanged"
+            if done_cnt % 25 == 0 or done_cnt == len(jobs) or hits:
+                status_str = (
+                    f"NEW ({len(hits)}) -> {hits[-1].get('version_name') or hits[-1].get('ota_version')}"
+                    if hits
+                    else "unchanged"
+                )
                 print(f"  [fast {done_cnt}/{len(jobs)}] {model} ({region}): {status_str}", flush=True)
             pk = _pair_key(model, region)
             st = state[pk]
             st["last_checked_utc"] = _utc_now()
-            if hit:
+            if hits:
                 dev = dev_map[model]
-                added = append_history_record(
-                    root / "history",
-                    brand=dev["brand"],
-                    model=model,
-                    market_name=dev.get("market_name", ""),
-                    region=region,
-                    record=hit,
-                    source="update-v3:fast",
-                )
-                if hit.get("ota_version"):
-                    st["last_ota_version"] = hit["ota_version"]
+                for hit in hits:
+                    added = append_history_record(
+                        root / "history",
+                        brand=dev["brand"],
+                        model=model,
+                        market_name=dev.get("market_name", ""),
+                        region=region,
+                        record=hit,
+                        source="update-v3:fast",
+                    )
+                    if hit.get("ota_version"):
+                        st["last_ota_version"] = hit["ota_version"]
+                    if added:
+                        new_hits.append(f"{model} ({region}) -> {hit.get('version_name') or hit.get('ota_version')}")
                 st["last_hit_utc"] = _utc_now()
                 st["eol"] = False
-                if added:
-                    new_hits.append(f"{model} ({region}) -> {hit.get('version_name') or hit.get('ota_version')}")
             else:
                 last_hit = _parse_utc(st.get("last_hit_utc", ""))
                 if last_hit and (now_ts - last_hit) > EOL_DAYS * 86400:
