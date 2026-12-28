@@ -1,4 +1,603 @@
 {
+  "CPH2201:BR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:EU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:IN": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2201_11.F.53_2530_202405180005",
+    "matched_mode": "manual",
+    "nv_id": "NV1B",
+    "product_name": "CPH2201",
+    "server_key": "IN",
+    "status": "active"
+  },
+  "CPH2201:KZ": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:LATAM": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:LK": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:MEA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:OCA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:PH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:RU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:SA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:SG": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2201_11.F.56_2560_202510131134",
+    "matched_mode": "server_auto",
+    "nv_id": "NV2C",
+    "product_name": "CPH2201",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2201:TH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:TR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2201:TW": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2201_11.F.56_2560_202510131134",
+    "matched_mode": "manual",
+    "nv_id": "NV1A",
+    "product_name": "CPH2201",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2201:VN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:BR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:EU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:IN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:KZ": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:LATAM": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:LK": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:MEA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:OCA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:PH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:RU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:SA": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2203_11.F.72_2720_202604151146",
+    "matched_mode": "manual",
+    "nv_id": "NV83",
+    "product_name": "CPH2203",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2203:SG": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2203_11.F.72_2720_202604151147",
+    "matched_mode": "server_auto",
+    "nv_id": "NV2C",
+    "product_name": "CPH2203",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2203:TH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:TR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:TW": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2203:VN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:BR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:EU": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "",
+    "matched_mode": "manual",
+    "nv_id": "NV44",
+    "product_name": "CPH2205EEA",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2205:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:IN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:KZ": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2205_11.F.72_2720_202604151915",
+    "matched_mode": "server_auto",
+    "nv_id": "NV5A",
+    "product_name": "CPH2205",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2205:LATAM": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2205_11.F.72_2720_202604151915",
+    "matched_mode": "client_auto",
+    "nv_id": "NV9A",
+    "product_name": "CPH2205",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2205:LK": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:MEA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:OCA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:PH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:RU": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2205_11.F.72_2720_202604151915",
+    "matched_mode": "server_auto",
+    "nv_id": "NV37",
+    "product_name": "CPH2205RU",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2205:SA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:SG": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:TH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:TR": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2205_11.F.72_2720_202604151926",
+    "matched_mode": "server_auto",
+    "nv_id": "NV51",
+    "product_name": "CPH2205TR",
+    "server_key": "GL",
+    "status": "active"
+  },
+  "CPH2205:TW": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2205:VN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:BR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:EU": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2207_11.F.76_2760_202510121511",
+    "matched_mode": "client_auto",
+    "nv_id": "NV44",
+    "product_name": "CPH2207EEA",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2207:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:IN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:KZ": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:LATAM": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:LK": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:MEA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:OCA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:PH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:RU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:SA": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2207_11.F.76_2760_202510121510",
+    "matched_mode": "client_auto",
+    "nv_id": "NV83",
+    "product_name": "CPH2207",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2207:SG": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:TH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:TR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:TW": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2207:VN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:BR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:EU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:IN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:KZ": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:LATAM": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:LK": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:MEA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:OCA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:PH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:RU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:SA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:SG": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:TH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:TR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:TW": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2209:VN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:BR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:EU": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2211_11.F.59_2590_202510241722",
+    "matched_mode": "client_auto",
+    "nv_id": "NV44",
+    "product_name": "CPH2211EEA",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2211:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:IN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:KZ": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:LATAM": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:LK": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:MEA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:OCA": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:PH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:RU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:SA": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2211_11.F.61_2610_202604091517",
+    "matched_mode": "manual",
+    "nv_id": "NV83",
+    "product_name": "CPH2211",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2211:SG": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2211_11.F.62_2620_202611171108",
+    "matched_mode": "manual",
+    "nv_id": "NV2C",
+    "product_name": "CPH2211",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2211:TH": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:TR": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2211:TW": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2211_11.F.62_2620_202611171108",
+    "matched_mode": "manual",
+    "nv_id": "NV1A",
+    "product_name": "CPH2211",
+    "server_key": "EU",
+    "status": "active"
+  },
+  "CPH2211:VN": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2213:EU": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2213:GLO": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2213:ID": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2213:IN": {
+    "eol": false,
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_hit_utc": "2026-12-28T17:01:48Z",
+    "last_ota_version": "CPH2213_11.F.62_2620_202611181117",
+    "matched_mode": "taste",
+    "nv_id": "NV1B",
+    "product_name": "CPH2213",
+    "server_key": "IN",
+    "status": "active"
+  },
+  "CPH2213:MY": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
+  "CPH2213:SG": {
+    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "status": "checked_empty"
+  },
   "CPH2697:BR": {
     "last_checked_utc": "2026-12-27T11:40:26Z",
     "status": "checked_empty"

@@ -1,0 +1,91 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "Android 13",
+      "first_seen_utc": "2026-12-28T17:01:48Z",
+      "matched_mode": "taste",
+      "md5": "a6689b8764d53fb1200ad4848e6abede",
+      "os_version": "ColorOS 13.0.0",
+      "ota_version": "CPH2213_11.F.62_2620_202611181117",
+      "region": "IN",
+      "security_patch": "2026-01-01",
+      "size_bytes": 5905336619,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-4c78c6dc7ff86b00cdac640d617b0567/component-ota/26/11/19/5c27988ebe8a410da1dc92ee376fea28.zip",
+      "version_name": "CPH2213_11_F.62"
+    },
+    {
+      "android_version": "Android 13",
+      "first_seen_utc": "2026-12-28T17:01:48Z",
+      "matched_mode": "manual",
+      "md5": "3e81f4e2a9a2a339088f969de78d0d1d",
+      "os_version": "ColorOS 13.0.0",
+      "ota_version": "CPH2213_11.F.61_2610_202604091520",
+      "region": "IN",
+      "security_patch": "2026-01-01",
+      "size_bytes": 5867730736,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-9edb79dd56f4ed20cbf4de7c2abdcd05/component-ota/26/05/19/a3cdeb35ef1b4aaead79e6a689480048.zip",
+      "version_name": "CPH2213_11_F.61"
+    },
+    {
+      "android_version": "Android 12",
+      "first_seen_utc": "2026-12-28T17:01:48Z",
+      "matched_mode": "client_auto",
+      "md5": "bf97547379a381432f37383d82bc8bc9",
+      "os_version": "ColorOS 12.1",
+      "ota_version": "",
+      "region": "IN",
+      "security_patch": "2022-11-05",
+      "size_bytes": 1346382,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-6cf0e54e6ddd318b00abb1aecf8f9c52/component-ota/22/11/25/4061abf582ed480c9e356dd3e70af5bc.zip",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 12",
+      "first_seen_utc": "2026-12-28T17:01:48Z",
+      "matched_mode": "manual",
+      "md5": "bf97547379a381432f37383d82bc8bc9",
+      "os_version": "ColorOS 12.1",
+      "ota_version": "",
+      "region": "IN",
+      "security_patch": "2022-11-05",
+      "size_bytes": 1346382,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-1c63e83c24f9bb7a6e201d22b86a34f7/component-ota/22/11/25/4061abf582ed480c9e356dd3e70af5bc.zip",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 11",
+      "first_seen_utc": "2026-12-28T17:01:48Z",
+      "matched_mode": "manual",
+      "md5": "69b46087abc04c72a3adacbf9d836256",
+      "os_version": "ColorOS 11.1",
+      "ota_version": "",
+      "region": "IN",
+      "security_patch": "2021-11-05",
+      "size_bytes": 1212983,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-58dc8160cb7c197e16492ba7ed3f424d/component-ota/21/12/08/75b3986970104c59b5661ebfdf6234f9.zip",
+      "version_name": ""
+    },
+    {
+      "android_version": "Android 11",
+      "first_seen_utc": "2026-12-28T17:01:48Z",
+      "matched_mode": "manual",
+      "md5": "69b46087abc04c72a3adacbf9d836256",
+      "os_version": "ColorOS 11.1",
+      "ota_version": "",
+      "region": "IN",
+      "security_patch": "2021-11-05",
+      "size_bytes": 1212983,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-cce41fad2f1945a79203783d3a516a23/component-ota/21/12/08/75b3986970104c59b5661ebfdf6234f9.zip",
+      "version_name": ""
+    }
+  ],
+  "market_name": "OPPO Reno5 Z",
+  "model": "CPH2213"
+}
