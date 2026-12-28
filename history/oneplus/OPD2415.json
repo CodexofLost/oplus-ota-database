@@ -45,6 +45,20 @@
     },
     {
       "android_version": "Android 17",
+      "first_seen_utc": "2026-12-28T13:40:02Z",
+      "matched_mode": "server_auto",
+      "md5": "fee5572000845fdebcedc6b6f3c393fb",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2415_11.F.38_2380_202612092339",
+      "region": "GLO",
+      "security_patch": "2026-11-01",
+      "size_bytes": 6591440537,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-sg.allawnos.com/downloadCheck?c=c1b8fd82c992573445b325a7e19baf0b&p=f088224e01691389a4bc97074535d5324f7f47c52a65c0ed7e4fc7859e96d56247b0674da8522cbd4359452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b1a0fab7d8131017f15cdcd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=323594a62838222cebf641802143ebec",
+      "version_name": "OPD2415_17.0.1.200(EX01)"
+    },
+    {
+      "android_version": "Android 17",
       "first_seen_utc": "2026-12-27T11:25:24Z",
       "matched_mode": "server_auto",
       "md5": "66e5d6c21f45c5db17b8bb81d4e6c799",
