@@ -17,7 +17,7 @@
   },
   "CPH2201:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2201_11.F.53_2530_202405180005",
     "matched_mode": "manual",
@@ -64,7 +64,7 @@
   },
   "CPH2201:SG": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:18Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2201_11.F.56_2560_202510131134",
     "matched_mode": "server_auto",
@@ -83,7 +83,7 @@
   },
   "CPH2201:TW": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:18Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2201_11.F.56_2560_202510131134",
     "matched_mode": "manual",
@@ -150,7 +150,7 @@
   },
   "CPH2203:SA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:18Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2203_11.F.72_2720_202604151146",
     "matched_mode": "manual",
@@ -161,7 +161,7 @@
   },
   "CPH2203:SG": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:18Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2203_11.F.72_2720_202604151147",
     "matched_mode": "server_auto",
@@ -215,7 +215,7 @@
   },
   "CPH2205:KZ": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:18Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2205_11.F.72_2720_202604151915",
     "matched_mode": "server_auto",
@@ -226,7 +226,7 @@
   },
   "CPH2205:LATAM": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2205_11.F.72_2720_202604151915",
     "matched_mode": "client_auto",
@@ -257,7 +257,7 @@
   },
   "CPH2205:RU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2205_11.F.72_2720_202604151915",
     "matched_mode": "server_auto",
@@ -280,7 +280,7 @@
   },
   "CPH2205:TR": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2205_11.F.72_2720_202604151926",
     "matched_mode": "server_auto",
@@ -303,7 +303,7 @@
   },
   "CPH2207:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2207_11.F.76_2760_202510121511",
     "matched_mode": "client_auto",
@@ -358,7 +358,7 @@
   },
   "CPH2207:SA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2207_11.F.76_2760_202510121510",
     "matched_mode": "client_auto",
@@ -469,7 +469,7 @@
   },
   "CPH2211:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2211_11.F.59_2590_202510241722",
     "matched_mode": "client_auto",
@@ -524,7 +524,7 @@
   },
   "CPH2211:SA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2211_11.F.61_2610_202604091517",
     "matched_mode": "manual",
@@ -535,7 +535,7 @@
   },
   "CPH2211:SG": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2211_11.F.62_2620_202611171108",
     "matched_mode": "manual",
@@ -554,7 +554,7 @@
   },
   "CPH2211:TW": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:19Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2211_11.F.62_2620_202611171108",
     "matched_mode": "manual",
@@ -581,7 +581,7 @@
   },
   "CPH2213:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T17:01:48Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-28T17:01:48Z",
     "last_ota_version": "CPH2213_11.F.62_2620_202611181117",
     "matched_mode": "taste",
@@ -608,7 +608,7 @@
   },
   "CPH2697:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.63_2630_202604230327",
     "matched_mode": "manual",
@@ -623,7 +623,7 @@
   },
   "CPH2697:ID": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.A.20_0200_202412272132",
     "matched_mode": "manual",
@@ -634,7 +634,7 @@
   },
   "CPH2697:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "manual",
@@ -645,7 +645,7 @@
   },
   "CPH2697:KZ": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "manual",
@@ -660,7 +660,7 @@
   },
   "CPH2697:LK": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "server_auto",
@@ -675,7 +675,7 @@
   },
   "CPH2697:MY": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "server_auto",
@@ -686,7 +686,7 @@
   },
   "CPH2697:OCA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:20Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "manual",
@@ -701,7 +701,7 @@
   },
   "CPH2697:RU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "taste",
@@ -712,7 +712,7 @@
   },
   "CPH2697:SA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "server_auto",
@@ -723,7 +723,7 @@
   },
   "CPH2697:SG": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "client_auto",
@@ -734,7 +734,7 @@
   },
   "CPH2697:TH": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:56Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "manual",
@@ -745,7 +745,7 @@
   },
   "CPH2697:TR": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131849",
     "matched_mode": "manual",
@@ -756,7 +756,7 @@
   },
   "CPH2697:TW": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "taste",
@@ -767,7 +767,7 @@
   },
   "CPH2697:VN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:40:26Z",
     "last_ota_version": "CPH2697_11.F.67_2670_202611131848",
     "matched_mode": "manual",
@@ -778,7 +778,7 @@
   },
   "CPH2743:BR": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:25:23Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052335",
     "matched_mode": "manual",
@@ -789,9 +789,9 @@
   },
   "CPH2743:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
-    "last_hit_utc": "2026-12-26T14:13:03Z",
-    "last_ota_version": "CPH2743_11.C.52_1520_202610191637",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
+    "last_hit_utc": "2026-12-29T13:01:22Z",
+    "last_ota_version": "CPH2743_11.F.66_2660_202611052336",
     "matched_mode": "manual",
     "nv_id": "NV44",
     "product_name": "CPH2743EEA",
@@ -804,7 +804,7 @@
   },
   "CPH2743:ID": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:21Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -823,7 +823,7 @@
   },
   "CPH2743:LATAM": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-26T14:13:03Z",
     "last_ota_version": "CPH2743_11.C.51_1510_202609102016",
     "matched_mode": "manual",
@@ -834,7 +834,7 @@
   },
   "CPH2743:LK": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -845,7 +845,7 @@
   },
   "CPH2743:MEA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -856,7 +856,7 @@
   },
   "CPH2743:MY": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:57Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -875,7 +875,7 @@
   },
   "CPH2743:RU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -886,7 +886,7 @@
   },
   "CPH2743:SA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -897,7 +897,7 @@
   },
   "CPH2743:SG": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052335",
     "matched_mode": "manual",
@@ -908,7 +908,7 @@
   },
   "CPH2743:TH": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:22Z",
     "last_hit_utc": "2026-12-27T11:25:22Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -919,7 +919,7 @@
   },
   "CPH2743:TR": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T11:25:23Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052334",
     "matched_mode": "manual",
@@ -930,9 +930,9 @@
   },
   "CPH2743:TW": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
-    "last_hit_utc": "2026-12-26T14:13:03Z",
-    "last_ota_version": "CPH2743_11.C.53_1530_202611032242",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
+    "last_hit_utc": "2026-12-29T13:01:23Z",
+    "last_ota_version": "CPH2743_11.F.66_2660_202611052335",
     "matched_mode": "manual",
     "nv_id": "NV1A",
     "product_name": "CPH2743",
@@ -941,7 +941,7 @@
   },
   "CPH2743:VN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T11:25:23Z",
     "last_ota_version": "CPH2743_11.F.66_2660_202611052333",
     "matched_mode": "manual",
@@ -960,7 +960,7 @@
   },
   "CPH2825:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:49:46Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031839",
     "matched_mode": "manual",
@@ -975,7 +975,7 @@
   },
   "CPH2825:ID": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:58Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:53:51Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "server_auto",
@@ -986,7 +986,7 @@
   },
   "CPH2825:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:49:45Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1005,7 +1005,7 @@
   },
   "CPH2825:LK": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:49:46Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1016,7 +1016,7 @@
   },
   "CPH2825:MEA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:49:46Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1027,7 +1027,7 @@
   },
   "CPH2825:MY": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:53:52Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1046,7 +1046,7 @@
   },
   "CPH2825:RU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:23Z",
     "last_hit_utc": "2026-12-27T12:49:46Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1057,7 +1057,7 @@
   },
   "CPH2825:SA": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-27T12:49:47Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "server_auto",
@@ -1068,7 +1068,7 @@
   },
   "CPH2825:SG": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-27T12:49:47Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1079,7 +1079,7 @@
   },
   "CPH2825:TH": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-27T12:49:48Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1090,7 +1090,7 @@
   },
   "CPH2825:TR": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-27T12:49:47Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031839",
     "matched_mode": "manual",
@@ -1101,7 +1101,7 @@
   },
   "CPH2825:TW": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:39:59Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-27T12:49:48Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "manual",
@@ -1112,7 +1112,7 @@
   },
   "CPH2825:VN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-27T12:49:48Z",
     "last_ota_version": "CPH2825_11.C.45_1450_202611031838",
     "matched_mode": "server_auto",
@@ -1123,7 +1123,7 @@
   },
   "OPD2203:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:24Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "OPD2203_11.H.10_3100_202611110934",
     "matched_mode": "server_auto",
@@ -1134,7 +1134,7 @@
   },
   "OPD2203:GLO": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "OPD2203_11.H.10_3100_202611110934",
     "matched_mode": "server_auto",
@@ -1145,7 +1145,7 @@
   },
   "OPD2203:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "OPD2203_11.H.10_3100_202611110933",
     "matched_mode": "manual",
@@ -1156,7 +1156,7 @@
   },
   "OPD2403:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-27T11:25:23Z",
     "last_ota_version": "OPD2403_11.H.10_3100_202611231802",
     "matched_mode": "taste",
@@ -1167,7 +1167,7 @@
   },
   "OPD2403:GLO": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-27T11:25:24Z",
     "last_ota_version": "OPD2403_11.H.10_3100_202611231802",
     "matched_mode": "client_auto",
@@ -1178,7 +1178,7 @@
   },
   "OPD2403:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:00Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-27T11:25:24Z",
     "last_ota_version": "OPD2403_11.H.10_3100_202611231801",
     "matched_mode": "server_auto",
@@ -1189,7 +1189,7 @@
   },
   "OPD2404:CN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:05Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-27T11:25:24Z",
     "last_ota_version": "OPD2404_11.H.10_3100_202611231838",
     "matched_mode": "server_auto",
@@ -1200,7 +1200,7 @@
   },
   "OPD2413:CN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:01Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "OPD2413_11.F.38_2380_202612062325",
     "matched_mode": "manual",
@@ -1211,7 +1211,7 @@
   },
   "OPD2415:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:01Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "OPD2415_11.C.28_1280_202609120012",
     "matched_mode": "manual",
@@ -1222,7 +1222,7 @@
   },
   "OPD2415:GLO": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-28T13:40:02Z",
     "last_ota_version": "OPD2415_11.F.38_2380_202612092339",
     "matched_mode": "server_auto",
@@ -1233,9 +1233,9 @@
   },
   "OPD2415:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:01Z",
-    "last_hit_utc": "2026-12-26T16:17:15Z",
-    "last_ota_version": "OPD2415_11.F.38_2380_202612092338",
+    "last_checked_utc": "2026-12-29T13:01:26Z",
+    "last_hit_utc": "2026-12-29T13:01:26Z",
+    "last_ota_version": "OPD2415_11.F.39_2390_202612241922",
     "matched_mode": "taste",
     "nv_id": "NV1B",
     "product_name": "OPD2415IN",
@@ -1244,7 +1244,7 @@
   },
   "PHK110YS:CN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:01Z",
+    "last_checked_utc": "2026-12-29T13:01:25Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "PHK110YS_11.H.60_3600_202611041016",
     "matched_mode": "server_auto",
@@ -1255,7 +1255,7 @@
   },
   "PJE110YS:CN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:26Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "PJE110YS_11.F.32_2320_202611051748",
     "matched_mode": "manual",
@@ -1266,7 +1266,7 @@
   },
   "RMX2202:CN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:01Z",
+    "last_checked_utc": "2026-12-29T13:01:26Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "RMX2202_11.H.15_4150_202503041942",
     "matched_mode": "client_auto",
@@ -1277,7 +1277,7 @@
   },
   "RMX2202:EU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:26Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "RMX2202_11.H.18_4180_202510171005",
     "matched_mode": "manual",
@@ -1288,7 +1288,7 @@
   },
   "RMX2202:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:26Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "RMX2202_11.H.16_4160_202507101123",
     "matched_mode": "server_auto",
@@ -1299,7 +1299,7 @@
   },
   "RMX2202:RU": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:26Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "RMX2202_11.H.16_4160_202507101123",
     "matched_mode": "manual",
@@ -1310,7 +1310,7 @@
   },
   "RMX2202:TH": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:27Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "RMX2202_11.H.16_4160_202507101123",
     "matched_mode": "server_auto",
@@ -1321,7 +1321,7 @@
   },
   "RMX2202:TW": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:02Z",
+    "last_checked_utc": "2026-12-29T13:01:27Z",
     "last_hit_utc": "2026-12-26T16:17:15Z",
     "last_ota_version": "RMX2202_11.H.16_4160_202507101123",
     "matched_mode": "manual",
@@ -1332,7 +1332,7 @@
   },
   "RMX3844:IN": {
     "eol": false,
-    "last_checked_utc": "2026-12-28T13:40:03Z",
+    "last_checked_utc": "2026-12-29T13:01:27Z",
     "last_hit_utc": "2026-12-26T14:13:03Z",
     "last_ota_version": "RMX3844_11.F.48_2480_202611110039",
     "matched_mode": "client_auto",

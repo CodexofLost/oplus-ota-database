@@ -3,6 +3,20 @@
   "builds": [
     {
       "android_version": "Android 17",
+      "first_seen_utc": "2026-12-29T13:01:26Z",
+      "matched_mode": "taste",
+      "md5": "47dfeb70c5a146b08a3869b268cf464a",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "OPD2415_11.F.39_2390_202612241922",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 6621576207,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=f80ec3b4c08cd919318f7b92ca028b04&p=a50845bd664d8546c06013423d4b26d228dc4cfe10444463047185eca591dcd50f5bf2c1c5c6d3adb20c4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b2d6e1a7d8131017f15de8a&taste=1&supportDLTaste=1&mode=1&tr=manual&s=02fe86ddc6700b2bbdc73ba29ea7c9bd",
+      "version_name": "OPD2415_17.0.1.201(EX01)"
+    },
+    {
+      "android_version": "Android 17",
       "first_seen_utc": "2026-12-26T16:17:15Z",
       "matched_mode": "taste",
       "md5": "dcd71ffce0f9a8b5269e7a760c1fcab3",

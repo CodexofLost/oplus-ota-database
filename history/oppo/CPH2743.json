@@ -44,6 +44,20 @@
       "version_name": "CPH2743_15.0.2.610(EX01)"
     },
     {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-29T13:01:23Z",
+      "matched_mode": "manual",
+      "md5": "e9f5638246d5367ae71c74ad33aad0bf",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052335",
+      "region": "TW",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7658166760,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=9d1b7146f30911ee7e7cb42ba71e9deb&p=c25c9713dbb4a25e849e35f26939ee160ef0891bf3db7374293e8afc029d35dc173dfda2378c813a36ab181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6aed466e7d8131017f159683&taste=0&supportDLTaste=0&mode=1&tr=manual&s=923bf0161b6d7c2c4d1f88a0db0ae17e",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
+    },
+    {
       "android_version": "Android 16",
       "first_seen_utc": "2026-12-26T14:13:03Z",
       "matched_mode": "manual",
@@ -476,6 +490,20 @@
       "source": "update-v3:discover",
       "url": "https://gauss-componentotamanual.allawnofs.com/remove-cc861ff2900557287c76b082534568fc/component-ota/25/10/09/e8033a5d6f984cec9663a71c023aa117.zip",
       "version_name": "CPH2743_15.0.2.610(EX01)"
+    },
+    {
+      "android_version": "Android 17",
+      "first_seen_utc": "2026-12-29T13:01:22Z",
+      "matched_mode": "manual",
+      "md5": "4b0003f387fdb0ea4538b4605d649869",
+      "os_version": "ColorOS 17.0.0",
+      "ota_version": "CPH2743_11.F.66_2660_202611052336",
+      "region": "EU",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7327538780,
+      "source": "update-v3:fast",
+      "url": "https://component-ota-eu.allawnos.com/downloadCheck?c=14dccd546fdeb9328990d60cb2247b47&p=c25c9713dbb4a25e849e67ff396ae31703a4df48f68f737a2c308af750923bd71639f0a1668d826e67ae181c2077&d=851ad54c99bfa241d5d076b47975b91b5ae3d60ba797246f7975c5af5dc86d924a61afb32ddb8867&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b33209f7d8131017f15e258&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0d775f8d935503e54fb763e02a2f4d52",
+      "version_name": "CPH2743_17.0.0.100(EX01)"
     },
     {
       "android_version": "Android 16",
