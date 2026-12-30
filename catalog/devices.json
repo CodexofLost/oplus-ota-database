@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-27T12:35:38Z",
+  "updated_utc": "2026-12-30T07:52:37Z",
   "total_devices": 649,
   "counts_by_brand": {
     "oneplus": 125,
@@ -22,7 +22,7 @@
     "mobilemodels:realme:global": 200,
     "mobilemodels:realme:cn": 83,
     "certified": 702,
-    "manual": 10
+    "manual": 11
   },
   "devices": [
     {
@@ -4778,6 +4778,7 @@
       ],
       "sources": [
         "certified",
+        "manual",
         "mobilemodels"
       ]
     },

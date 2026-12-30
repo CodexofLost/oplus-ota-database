@@ -598,6 +598,89 @@
     "last_checked_utc": "2026-12-28T17:01:48Z",
     "status": "checked_empty"
   },
+  "CPH2643:BR": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:EU": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:GLO": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:ID": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:IN": {
+    "eol": false,
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "last_hit_utc": "2026-12-30T07:54:25Z",
+    "last_ota_version": "CPH2643_11.F.13_2130_202611032311",
+    "matched_mode": "server_auto",
+    "nv_id": "NV1B",
+    "product_name": "CPH2643IN",
+    "server_key": "IN",
+    "status": "active"
+  },
+  "CPH2643:KZ": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:LATAM": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:LK": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:MEA": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:MY": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:OCA": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:PH": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:RU": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:SA": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:SG": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:TH": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:TR": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:TW": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
+  "CPH2643:VN": {
+    "last_checked_utc": "2026-12-30T07:54:25Z",
+    "status": "checked_empty"
+  },
   "CPH2697:BR": {
     "last_checked_utc": "2026-12-27T11:40:26Z",
     "status": "checked_empty"

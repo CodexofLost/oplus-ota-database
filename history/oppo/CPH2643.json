@@ -1,0 +1,77 @@
+{
+  "brand": "oppo",
+  "builds": [
+    {
+      "android_version": "Android 16",
+      "first_seen_utc": "2026-12-30T07:54:25Z",
+      "matched_mode": "server_auto",
+      "md5": "f811d7f7feb30127c710f8ad64d1e69a",
+      "os_version": "ColorOS 16.0.0",
+      "ota_version": "CPH2643_11.F.13_2130_202611032311",
+      "region": "IN",
+      "security_patch": "2026-11-01",
+      "size_bytes": 7271307167,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=f9c25f31b61baaf243850d8cb867db8a&p=a50845bd664e8544c06041176b4e76d52b8a11ac401244345820deeaa5c1db830f51ffce969b89a8e3094b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=73b56c9dd92832cdc63f98814e7a30ab&id=6b06db737d8131017f15b5d1&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0fe2642936a178c260b70d3b347e0ba9",
+      "version_name": "CPH2643_16.0.5.1310(EX01)"
+    },
+    {
+      "android_version": "Android 16",
+      "first_seen_utc": "2026-12-30T07:54:25Z",
+      "matched_mode": "manual",
+      "md5": "a4026c6fcc549932b509ab70f47e5679",
+      "os_version": "ColorOS 16.0.0",
+      "ota_version": "CPH2643_11.F.10_2100_202606221824",
+      "region": "IN",
+      "security_patch": "2026-06-01",
+      "size_bytes": 7062122631,
+      "source": "update-v3:discover",
+      "url": "https://component-ota-in.allawnos.com/downloadCheck?c=e9c232a8918cd4a468ba7d788ef9da23&p=a50845bd67498546c76043423d1c26847a8c4ca846444463057adee4a696d8d35f5cf5cfc09dd1f8e50f4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=73b56c9dd92832cdc63f98814e7a30ab&id=6a5a06db9e207b01827c81fa&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0bdd07eb65866d55b3faebc531cc31be",
+      "version_name": "CPH2643_16.0.5.1000(EX01)"
+    },
+    {
+      "android_version": "Android 15",
+      "first_seen_utc": "2026-12-30T07:54:25Z",
+      "matched_mode": "manual",
+      "md5": "77652d2409366c9e613dbc3046102e21",
+      "os_version": "ColorOS 15.0.0",
+      "ota_version": "CPH2643_11.C.48_1480_202601022000",
+      "region": "IN",
+      "security_patch": "2026-01-01",
+      "size_bytes": 6505679047,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-d14240374fe09b79c8911f65b72ce952/component-ota/26/01/06/1970bd5d3a3345d58836ffb0a46e2fa0.zip",
+      "version_name": "CPH2643_15.0.0.1600(EX01)"
+    },
+    {
+      "android_version": "Android 15",
+      "first_seen_utc": "2026-12-30T07:54:25Z",
+      "matched_mode": "server_auto",
+      "md5": "72901c9eee3c2b614020ade02a9995d1",
+      "os_version": "ColorOS 15.0.0",
+      "ota_version": "CPH2643_11.C.44_1440_202507141958",
+      "region": "IN",
+      "security_patch": "2025-07-01",
+      "size_bytes": 6300490467,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-35d3ce30f99aa554e0b850caa7974c53/component-ota/25/07/15/773b9a1cbe4d41c4aa413a4c04774986.zip",
+      "version_name": "CPH2643_15.0.0.1101(EX01)"
+    },
+    {
+      "android_version": "Android 14",
+      "first_seen_utc": "2026-12-30T07:54:25Z",
+      "matched_mode": "server_auto",
+      "md5": "e2205b98e1ca27b89ca1f7b11ffb1f14",
+      "os_version": "ColorOS 14.0.1",
+      "ota_version": "CPH2643_11.A.14_0140_202412022208",
+      "region": "IN",
+      "security_patch": "2024-12-05",
+      "size_bytes": 6125240396,
+      "source": "update-v3:discover",
+      "url": "https://gauss-componentotamanual.allawnofs.com/remove-bbabdc981c4c5848c0a7eb6c79bbd7f9/component-ota/24/12/04/7f8f98e905cf4becaf8a6e7cd580ae26.zip",
+      "version_name": "CPH2643_14.0.1.1410(EX01)"
+    }
+  ],
+  "market_name": "OPPO F27 Pro+ 5G",
+  "model": "CPH2643"
+}
